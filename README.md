@@ -57,21 +57,22 @@ A defensive security and OSINT toolkit for authorized assessments.
 <td width="50%" valign="top">
 
 <a href="https://github.com/zenyxsa/zenkai-pop">
-<img src="https://raw.githubusercontent.com/zenyxsa/zenkai-pop/main/assets/shot-desktop-widgets.png" width="100%" alt="Zenkai Pop desktop widgets screenshot">
+<img src="https://raw.githubusercontent.com/zenyxsa/zenkai-pop/main/assets/showcase-desktop-ventilator.jpg" width="100%" alt="Latest Zenkai Pop desktop showcase with Islands bar, palette editor and Ventilator audio visualizer">
 </a>
 
 ### [Zenkai Pop ↗](https://github.com/zenyxsa/zenkai-pop)
 
-**Linux desktop shell · Hyprland**
+**Custom Quickshell + Hyprland desktop shell**
 
-A customized, phone-inspired desktop experience for Arch-based Linux.
+A deeply customizable, phone-inspired desktop for Arch-based Linux, now featuring a more fluid media experience, GPU-powered visuals and expanded desktop controls.
 
-- Quickshell/QML widgets and themes
-- Dock, control center and settings
-- Equalizer, lockscreens and transitions
-- Installer and customization tools
+- Animated Bongo Cat, live synced lyrics and audio visualizers
+- Intel VA-API video wallpaper decoding with software fallback
+- Glass, Shelf and Islands dock/bar styles
+- Live Edit Desktop layout editor, phone-style panels and themes
+- Custom lockscreens, shader transitions and full desktop utilities
 
-**Quickshell** · **QML** · **Lua** · **Hyprland**
+**Quickshell** · **QML** · **Lua** · **Hyprland** · **GLSL**
 
 </td>
 </tr>
