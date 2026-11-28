@@ -10,6 +10,7 @@
 I build tools, customize Linux desktops, and explore how software works under the hood.
 
 [![GitHub](https://img.shields.io/badge/GitHub-zenyxsa-181717?style=for-the-badge&logo=github)](https://github.com/zenyxsa)
+[![Instagram](https://img.shields.io/badge/Instagram-%40Latiosmv-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/latiosmv/)
 [![Focus](https://img.shields.io/badge/Focus-Linux%20%26%20Systems-1793D1?style=for-the-badge&logo=linux&logoColor=white)](#about)
 
 [ Explore projects ↓ ](#-selected-work) · [ Tech stack ](#-toolbox) · [ Connect ](#-connect)
