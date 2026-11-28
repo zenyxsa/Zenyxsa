@@ -1,88 +1,122 @@
 <div align="center">
 
-# Rishabh Kumar · <code>zenyxsa</code>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:312e81,100:0891b2&text=ZENYXSA&fontColor=ffffff&fontSize=68&fontAlignY=42&desc=Linux%20%2F%20Open%20Source%20%2F%20Systems%20%2F%20Security&descAlignY=63&descSize=15" width="100%" alt="Zenyxsa — Linux, open source, systems and security">
+
+# Rishabh Kumar
+### @zenyxsa
 
 **Linux Developer · Open Source · Systems & Cybersecurity**
 
-Building, customizing and exploring software — from Linux desktop environments to security tooling.
+I build tools, customize Linux desktops, and explore how software works under the hood.
 
-[GitHub](https://github.com/zenyxsa) · [Projects](#featured-projects) · [Tech Stack](#technology)
+[![GitHub](https://img.shields.io/badge/GitHub-zenyxsa-181717?style=for-the-badge&logo=github)](https://github.com/zenyxsa)
+[![Focus](https://img.shields.io/badge/Focus-Linux%20%26%20Systems-1793D1?style=for-the-badge&logo=linux&logoColor=white)](#about)
+
+[ Explore projects ↓ ](#-selected-work) · [ Tech stack ](#-toolbox) · [ Connect ](#-connect)
 
 </div>
 
 ---
 
-## About
+## 01 / About
 
-- Linux enthusiast who enjoys understanding systems, customizing desktops and building practical tools.
-- Interested in **cybersecurity, networking, Linux internals and open-source software**.
-- Exploring software development across Python, C/C++, Rust and web technologies.
-- I value learning by building, experimenting and improving projects in public.
+- 🐧 Linux enthusiast interested in desktop environments, Wayland and system customization.
+- 🔐 Exploring cybersecurity, OSINT, networking and defensive security.
+- ⚙️ Building practical software with Python, C/C++, Rust and Qt/QML.
+- 🌱 Learning by experimenting, shipping projects and improving in public.
 
-## Featured Projects
+> *Curiosity is the source. The terminal is the workshop.*
+
+## 02 / Selected work
+
+A few things I've been building and customizing. Open a project to explore its code, features and setup.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [GhostSec](https://github.com/zenyxsa/ghostsec)
+<a href="https://github.com/zenyxsa/ghostsec">
+<img src="https://raw.githubusercontent.com/zenyxsa/ghostsec/main/assets/ghostsec-banner.png" width="100%" alt="GhostSec project banner">
+</a>
 
-A Python cybersecurity toolkit for defensive research and authorized security assessments.
+### [GhostSec ↗](https://github.com/zenyxsa/ghostsec)
 
-- OSINT and exposure checks
-- URL risk analysis and network/web assessment
-- Optional local AI integration
-- SQLite assessment history and HTML/PDF reports
+**Cybersecurity toolkit · Python**
 
-**Stack:** Python · SQLite · Ollama
+A defensive security and OSINT toolkit for authorized assessments.
+
+- URL risk analysis and OSINT helpers
+- Bounded network and web assessment
+- Optional local Ollama AI workflow
+- SQLite history with HTML/PDF reports
+
+**Python** · **SQLite** · **Ollama**
 
 </td>
 <td width="50%" valign="top">
 
-### [Zenkai Pop](https://github.com/zenyxsa/zenkai-pop)
+<a href="https://github.com/zenyxsa/zenkai-pop">
+<img src="https://raw.githubusercontent.com/zenyxsa/zenkai-pop/main/assets/shot-desktop-widgets.png" width="100%" alt="Zenkai Pop desktop widgets screenshot">
+</a>
 
-A highly customized desktop shell for Hyprland on Arch-based Linux, built around a distinctive phone-inspired interface.
+### [Zenkai Pop ↗](https://github.com/zenyxsa/zenkai-pop)
 
-- Quickshell/QML desktop experience
-- Widgets, themes, dock and control panel
-- Equalizer, lock screens and wallpaper transitions
-- Installer and desktop customization tools
+**Linux desktop shell · Hyprland**
 
-**Stack:** Quickshell · QML · Lua · Hyprland
+A customized, phone-inspired desktop experience for Arch-based Linux.
+
+- Quickshell/QML widgets and themes
+- Dock, control center and settings
+- Equalizer, lockscreens and transitions
+- Installer and customization tools
+
+**Quickshell** · **QML** · **Lua** · **Hyprland**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [zen-niridots](https://github.com/zenyxsa/zen-niridots)
+<a href="https://github.com/zenyxsa/zen-niridots">
+<img src="https://github.com/user-attachments/assets/1fe258bc-8aec-4fd9-8574-d9d7472c3cc8" width="100%" alt="zen-niridots desktop showcase">
+</a>
 
-A customized iNiR desktop shell for the Niri Wayland compositor.
+### [zen-niridots ↗](https://github.com/zenyxsa/zen-niridots)
+
+**Wayland desktop shell · Niri**
+
+My customized iNiR-based desktop shell setup for the Niri compositor.
 
 - Quickshell-powered desktop components
-- Personalized panels, dock and visual styling
+- Personalized panels, dock and styling
 - Arch Linux-oriented configuration
 
-**Stack:** Quickshell · QML · Niri · Wayland
+**Quickshell** · **QML** · **Niri** · **Wayland**
 
 </td>
 <td width="50%" valign="top">
 
-### [ZenWall](https://github.com/zenyxsa/ZenWall)
+<a href="https://github.com/zenyxsa/ZenWall">
+<img src="https://opengraph.githubassets.com/1/zenyxsa/ZenWall" width="100%" alt="ZenWall repository preview">
+</a>
 
-A cross-platform wallpaper switcher with native desktop integration.
+### [ZenWall ↗](https://github.com/zenyxsa/ZenWall)
 
-- Qt/QML interface
-- Linux Wayland support through awww
-- Native Windows wallpaper support
+**Cross-platform wallpaper switcher**
 
-**Stack:** C++17 · Qt 6 · QML · CMake · Ninja
+A Qt-based wallpaper picker with native desktop integration.
+
+- Skew-inspired fullscreen selector
+- Image and video previews, search and favorites
+- Linux Wayland and Windows support
+
+**C++17** · **Qt 6** · **QML** · **CMake**
 
 </td>
 </tr>
 </table>
 
-## Technology
+## 03 / Toolbox
 
 **Languages**
 
@@ -91,30 +125,32 @@ A cross-platform wallpaper switcher with native desktop integration.
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
-**Systems & Tools**
+**Platforms & tools**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch-1793D1?style=flat-square&logo=archlinux&logoColor=white)
 ![Wayland](https://img.shields.io/badge/Wayland-FFBC00?style=flat-square&logo=wayland&logoColor=black)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 
-## Current Interests
+## 04 / Currently exploring
 
 - Linux desktop development and Wayland compositors
 - Cybersecurity, OSINT and network fundamentals
 - Systems programming and performance
-- Building useful open-source tools
+- Useful open-source tools and developer workflows
 
-## Connect
-
-- GitHub: [@zenyxsa](https://github.com/zenyxsa)
+## 05 / Find me
 
 <div align="center">
 
-<sub>Learn continuously. Build thoughtfully. Share openly.</sub>
+[![GitHub](https://img.shields.io/badge/GitHub-zenyxsa-181717?style=for-the-badge&logo=github)](https://github.com/zenyxsa)
+
+<sub>Build with curiosity. Customize with intent. Share what you learn.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0f172a,50:6366f1,100:06b6d4" width="100%" alt="">
 
 </div>
