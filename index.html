@@ -1,118 +1,2162 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-theme="cyan">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#070914"><meta name="description" content="ZENYXSA — developer, Linux enthusiast and open-source builder.">
-<title>ZENYXSA — Digital Universe</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#070914;--panel:rgba(17,22,43,.64);--line:rgba(145,164,255,.16);--text:#f2f5ff;--muted:#929bb8;--cyan:#64eaff;--blue:#788cff;--violet:#bb8cff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 8%,#19234a 0,transparent 42%),linear-gradient(180deg,#080b1a,#070914 60%)}a{color:inherit;text-decoration:none}.mono{font:11px 'DM Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--cyan)}.topbar{position:fixed;z-index:10;top:0;left:0;right:0;padding:20px clamp(20px,6vw,90px);display:flex;justify-content:space-between;align-items:center;background:linear-gradient(180deg,rgba(7,9,20,.88),transparent);backdrop-filter:blur(10px)}.brand{font-weight:800;letter-spacing:.18em;font-size:13px}.brand span{color:var(--cyan)}nav{display:flex;gap:30px;color:#b6bfd9;font-size:12px}nav a:hover{color:var(--cyan)}.status{font:10px 'DM Mono';color:#9eabc7}.status:before{content:"";display:inline-block;width:6px;height:6px;background:#6cf4c2;border-radius:50%;margin-right:9px;box-shadow:0 0 12px #6cf4c2}.hero{min-height:100svh;position:relative;display:grid;place-items:center;overflow:hidden;padding:110px 22px 70px}.hero-copy{position:relative;z-index:3;text-align:left;pointer-events:none;width:min(520px,48vw);margin-right:auto;margin-left:clamp(0px,5vw,80px)}.eyebrow{display:inline-flex;align-items:center;gap:12px;padding:9px 14px;border:1px solid var(--line);border-radius:99px;background:#11162b88}.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}h1{font-size:clamp(54px,11vw,132px);line-height:.94;letter-spacing:-.085em;margin:26px 0 18px;font-weight:800;text-shadow:0 0 55px #748dff24}h1 span{background:linear-gradient(100deg,#f4f7ff 20%,#8cecff 55%,#ad91ff 90%);background-clip:text;color:transparent}.sub{max-width:590px;margin:0 auto;color:#aab3ce;font-size:clamp(14px,1.7vw,17px);line-height:1.8}.hero-actions{display:flex;justify-content:flex-start;gap:12px;margin-top:30px;pointer-events:auto}.btn{padding:13px 19px;border-radius:8px;font-size:12px;font-weight:700;border:1px solid var(--line);background:#141a32a8;transition:.25s}.btn.primary{background:linear-gradient(110deg,#718cff,#8f7bff);border:0;color:white;box-shadow:0 8px 35px #687fff35}.btn:hover{transform:translateY(-3px);border-color:#8feaff}.hint{margin-top:48px;color:#68718e;font:10px 'DM Mono';letter-spacing:.18em}.scene{position:absolute;inset:0;z-index:1;cursor:grab;pointer-events:none}#world{opacity:.18}.scene:active{cursor:grabbing}#world{width:100%;height:100%;display:block}.hero:after{content:"";position:absolute;z-index:1;bottom:0;left:0;right:0;height:170px;background:linear-gradient(transparent,var(--bg));pointer-events:none}.section{max-width:1120px;margin:auto;padding:100px 24px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:34px}.section h2{font-size:clamp(30px,5vw,48px);letter-spacing:-.06em;margin:10px 0 0}.section-intro{color:var(--muted);max-width:420px;font-size:13px;line-height:1.8}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{position:relative;min-height:220px;padding:25px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#151b34c9,#0c1020c9);overflow:hidden;transition:.3s;transform-style:preserve-3d}.project:before{content:"";position:absolute;width:170px;height:170px;border-radius:50%;right:-90px;top:-90px;background:var(--glow,#6ceaff);filter:blur(65px);opacity:.18}.project:hover{transform:translateY(-7px) rotateX(2deg);border-color:#7feaff66}.project .num{font:10px 'DM Mono';color:#74809f}.project h3{font-size:21px;margin:27px 0 9px;letter-spacing:-.04em}.project p{font-size:12px;line-height:1.8;color:#9da7c2;margin:0 0 18px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tags span{font:9px 'DM Mono';color:#9eacd0;padding:6px 8px;border:1px solid var(--line);border-radius:5px}.project a{display:inline-block;margin-top:17px;font-size:11px;color:var(--cyan)}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.glass{border:1px solid var(--line);border-radius:15px;background:var(--panel);padding:28px;backdrop-filter:blur(15px)}.glass p{color:#a5aec8;font-size:13px;line-height:1.9}.stack{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.stack span{padding:9px 12px;background:#171e38;border:1px solid var(--line);border-radius:7px;font:10px 'DM Mono';color:#c3ccee}.terminal{font:12px 'DM Mono';line-height:2;color:#aab7d5}.terminal b{color:#74f0d0}.terminal em{color:#b69cff;font-style:normal}.contact{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.contact h2{max-width:500px}.links{display:flex;gap:10px;flex-wrap:wrap}.links a{padding:12px 15px;border:1px solid var(--line);border-radius:8px;font-size:11px;color:#cbd5f2}.links a:hover{border-color:var(--cyan);color:var(--cyan)}footer{padding:28px 24px;text-align:center;color:#626d8c;font:10px 'DM Mono';border-top:1px solid #ffffff0c}.scrolltop{position:fixed;right:20px;bottom:20px;z-index:5;border:1px solid var(--line);background:#11182c;color:var(--cyan);width:40px;height:40px;border-radius:50%;cursor:pointer;display:none}@media(max-width:760px){.hero-copy{width:min(92vw,520px);margin:0 auto;text-align:center;padding-top:36vh}.hero-actions{justify-content:center}.hero .sub{max-width:430px;text-shadow:0 2px 12px #050817}h1{font-size:clamp(48px,14vw,78px)}nav{gap:14px}nav a:nth-child(2){display:none}.status{display:none}.hero{min-height:92svh}.grid{grid-template-columns:1fr}.project{min-height:190px}.about-grid{grid-template-columns:1fr}.section{padding:75px 20px}.section-head{display:block}.section-intro{margin-top:15px}.hint{margin-top:35px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-</style>
-<style>
-.anime-avatar{position:absolute;z-index:2;right:8%;top:9%;width:min(43vw,490px);height:min(76vh,680px);min-height:440px;perspective:1100px;pointer-events:auto;filter:drop-shadow(0 25px 45px #02061588);animation:avatarFloat 5.5s ease-in-out infinite}
-.boy{position:absolute;inset:5% 8% 0;transform-style:preserve-3d;transform:rotateY(-10deg);animation:boyBreath 5s ease-in-out infinite}
-.avatar-aura{position:absolute;inset:12% 8% 5%;border-radius:50%;background:radial-gradient(ellipse,#187ad855 0, #163c8a25 42%,transparent 72%);filter:blur(24px)}
-.avatar-orbit{position:absolute;left:5%;right:5%;top:35%;height:42%;border:1px solid #66ddff70;border-radius:50%;transform:rotate(-24deg) rotateX(68deg);box-shadow:0 0 22px #44cfff44;animation:orbitSpin 16s linear infinite}
-.orbit-two{top:28%;left:0;right:0;border-color:#a18cff55;transform:rotate(34deg) rotateX(70deg);animation-direction:reverse}
-.head{position:absolute;left:22%;top:14%;width:58%;height:48%;transform-style:preserve-3d;z-index:4}
-.face{position:absolute;inset:12% 8% 0;border-radius:46% 46% 48% 48% / 40% 40% 58% 58%;background:linear-gradient(115deg,#ffe0d1,#f4bda9 75%,#d98f8c);box-shadow:inset -13px -8px 20px #9a536044,inset 8px 7px 15px #fff8;transform:translateZ(12px)}
-.ear{position:absolute;top:42%;width:13%;height:19%;border-radius:50%;background:#efb39f;z-index:-1}.ear-left{left:2%}.ear-right{right:2%}
-.hair-cap{position:absolute;z-index:5;left:5%;top:0;width:90%;height:39%;border-radius:52% 52% 30% 30%;background:linear-gradient(145deg,#54dfff 0%,#087ce7 40%,#06428e 100%);box-shadow:inset 12px 8px 20px #a9f4ff77, inset -14px -10px 22px #031b55aa,0 8px 15px #001b4c77;transform:translateZ(22px)}
-.lock{position:absolute;z-index:6;display:block;width:23%;height:47%;top:18%;background:linear-gradient(110deg,#69eaff 0%,#168be9 42%,#06418f 100%);clip-path:polygon(0 0,100% 0,78% 65%,48% 100%,40% 58%);filter:drop-shadow(3px 5px 3px #00194488);transform-origin:top center}
-.l1{left:5%;transform:rotate(-31deg)}.l2{left:19%;top:11%;height:53%;transform:rotate(-13deg);background:linear-gradient(110deg,#8af1ff,#0875df 60%,#073c85)}
-.l3{left:37%;top:8%;height:59%;width:25%;transform:rotate(3deg)}.l4{left:57%;top:12%;height:52%;transform:rotate(15deg);background:linear-gradient(110deg,#69eaff,#0875df 60%,#073c85)}
-.l5{left:73%;transform:rotate(30deg)}.l6{left:0;top:37%;height:43%;width:20%;transform:rotate(-42deg);background:linear-gradient(90deg,#0754b8,#35bfff)}
-.l7{right:0;top:35%;height:43%;width:20%;transform:rotate(43deg)}.l8{left:27%;top:29%;height:51%;width:23%;transform:rotate(-7deg);background:linear-gradient(90deg,#0b59b9,#48d8ff)}
-.l9{right:24%;top:27%;height:52%;width:23%;transform:rotate(9deg);background:linear-gradient(90deg,#48d8ff,#0863c5)}
-.brow{position:absolute;top:38%;width:23%;height:5%;border-radius:100%;background:#17406f;z-index:2}.brow-left{left:16%;transform:rotate(-8deg)}.brow-right{right:16%;transform:rotate(8deg)}
-.eye{position:absolute;top:43%;width:24%;height:12%;border-radius:48% 48% 55% 55%;background:#fff;box-shadow:0 2px 4px #7b454566;overflow:hidden;z-index:3}
-.eye-left{left:14%;transform:rotate(3deg)}.eye-right{right:14%;transform:rotate(-3deg)}
-.eye i{position:absolute;left:30%;top:-20%;width:42%;height:130%;border-radius:50%;background:radial-gradient(circle at 35% 28%,#d8fbff 0 10%,#42d5ff 15%,#0878dc 54%,#062e70 100%)}
-.eye b{position:absolute;left:43%;top:8%;width:17%;height:42%;border-radius:50%;background:#fff}
-.nose{position:absolute;left:48%;top:59%;width:4%;height:5%;border-radius:50%;background:#d98d85}.mouth{position:absolute;left:43%;top:72%;width:15%;height:3px;border-radius:50%;background:#a95367}
-.neck{position:absolute;z-index:2;top:55%;left:40%;width:22%;height:18%;border-radius:0 0 35% 35%;background:linear-gradient(90deg,#d88f8a,#ffd5c3,#d18a86)}
-.hoodie{position:absolute;left:0;right:0;bottom:-3%;height:43%;border-radius:48% 48% 12% 12%;background:linear-gradient(120deg,#263d70,#101b38 52%,#080e21);box-shadow:inset 12px 9px 25px #789dff33,inset -15px -10px 30px #020714;clip-path:polygon(22% 0,40% 0,50% 12%,60% 0,78% 0,100% 34%,91% 100%,9% 100%,0 34%)}
-.hoodie:before{content:"";position:absolute;left:29%;top:0;width:42%;height:37%;border:9px solid #080f25;border-bottom:0;border-radius:50% 50% 0 0}
-.hoodie i,.hoodie b{position:absolute;top:26%;height:35%;width:2px;background:#60e7ff;left:47%;box-shadow:0 0 7px #60e7ff}.hoodie b{left:53%}
-.hoodie span{position:absolute;left:35%;top:43%;width:30%;height:3px;background:#405c96;border-radius:5px}
-.earring{position:absolute;right:22%;top:39%;width:8px;height:18px;border-radius:8px;background:#61eaff;box-shadow:0 0 12px #61eaff;z-index:8}
-.avatar-spark{position:absolute;width:5px;height:5px;background:#a5f4ff;border-radius:50%;box-shadow:0 0 14px 4px #45bfff99;animation:sparkPulse 2.5s ease-in-out infinite}.s1{left:14%;top:27%}.s2{right:9%;top:52%;animation-delay:.8s}.s3{left:24%;bottom:13%;animation-delay:1.5s}
-@keyframes avatarFloat{0%,100%{translate:0 0}50%{translate:0 -10px}}@keyframes boyBreath{0%,100%{transform:rotateY(-10deg) rotateX(0)}50%{transform:rotateY(-5deg) rotateX(1deg)}}@keyframes orbitSpin{to{rotate:360deg}}@keyframes sparkPulse{0%,100%{opacity:.25;scale:.7}50%{opacity:1;scale:1.5}}
-@media(max-width:760px){.anime-avatar{top:1%;left:50%;right:auto;translate:-50% 0;width:min(82vw,360px);height:44vh;min-height:290px;max-height:390px;opacity:.96}.boy{inset:0 8% -12%}.hero-copy{position:relative;z-index:3;width:min(92vw,520px);margin:0 auto;text-align:center;padding-top:40vh}.hero-actions{justify-content:center}.hero .sub{max-width:430px;text-shadow:0 2px 12px #050817}.hint{margin-top:24px}}
-@media(prefers-reduced-motion:reduce){.anime-avatar,.boy,.avatar-orbit,.avatar-spark{animation:none}}
-</style></head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rishabh Kumar (@zenyxsa) — 3D Developer Portfolio</title>
+  <meta name="description" content="Interactive 3D portfolio of Rishabh Kumar (@zenyxsa), focused on cybersecurity, Linux systems, creative development and 3D web experiences." />
+  <style>
+    :root {
+      --bg-deep: #050814;
+      --bg-surface: rgba(10, 16, 34, 0.72);
+      --bg-card: rgba(13, 21, 46, 0.76);
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --accent-glow: rgba(56, 189, 248, 0.35);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    html[data-theme="violet"] {
+      --accent: #a78bfa;
+      --accent-2: #f472b6;
+      --accent-glow: rgba(167, 139, 250, 0.38);
+    }
+
+    html[data-theme="crimson"] {
+      --accent: #f43f5e;
+      --accent-2: #fb7185;
+      --accent-glow: rgba(244, 63, 94, 0.38);
+    }
+
+    html[data-theme="emerald"] {
+      --accent: #34d399;
+      --accent-2: #22d3ee;
+      --accent-glow: rgba(52, 211, 153, 0.36);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      overflow-x: hidden;
+    }
+
+    body {
+      background: transparent;
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Background Canvases */
+    #bg-2d,
+    #bg-3d {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    #bg-2d {
+      z-index: -3;
+    }
+
+    #bg-3d {
+      z-index: -2;
+      opacity: 0;
+      transition: opacity 1.1s ease;
+    }
+
+    #bg-3d.ready {
+      opacity: 1;
+    }
+
+    .bg-vignette {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 72% 45%, transparent 18%, rgba(5, 8, 20, 0.55) 75%),
+        linear-gradient(90deg, rgba(5, 8, 20, 0.84) 0%, rgba(5, 8, 20, 0.45) 48%, rgba(5, 8, 20, 0.18) 100%);
+    }
+
+    #matrix-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 90;
+      pointer-events: none;
+      display: none;
+    }
+
+    #matrix-exit-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      z-index: 95;
+      display: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid #22c55e;
+      background: rgba(5, 20, 10, 0.9);
+      color: #4ade80;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 0 20px rgba(34, 197, 94, 0.35);
+    }
+
+    /* Navigation */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(5, 8, 20, 0.68);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Mood HUD Switcher */
+    .mood-hud {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid var(--border-subtle);
+      padding: 4px 8px;
+      border-radius: 999px;
+    }
+
+    .mood-btn {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .mood-btn:hover {
+      transform: scale(1.18);
+    }
+
+    .mood-btn.active {
+      border-color: #ffffff;
+      transform: scale(1.15);
+    }
+
+    .mood-btn[data-set-theme="cyan"] { background: #38bdf8; }
+    .mood-btn[data-set-theme="violet"] { background: #a78bfa; }
+    .mood-btn[data-set-theme="crimson"] { background: #f43f5e; }
+    .mood-btn[data-set-theme="emerald"] { background: #34d399; }
+
+    /* Right-side Section Nav Dots */
+    .side-dots {
+      position: fixed;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 35;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .side-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(148, 163, 184, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: all 0.25s ease;
+      display: block;
+    }
+
+    .side-dot.active,
+    .side-dot:hover {
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+      transform: scale(1.3);
+    }
+
+    /* Layout Containers */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    section {
+      padding: 64px 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    .section-header {
+      margin-bottom: 28px;
+      max-width: 680px;
+    }
+
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      color: var(--text-muted);
+      margin-top: 8px;
+      font-size: 0.98rem;
+    }
+
+    /* Buttons & Touch-safe GitHub links */
+    .btn,
+    .gh-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      touch-action: manipulation;
+      position: relative;
+      z-index: 20;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #040814;
+      border: none;
+      box-shadow: 0 8px 24px var(--accent-glow);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px var(--accent-glow);
+    }
+
+    .btn-ghost {
+      background: rgba(15, 23, 42, 0.72);
+      color: var(--text-main);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 82vh;
+      display: flex;
+      align-items: center;
+      padding: 56px 0 44px;
+    }
+
+    .hero-content {
+      max-width: 620px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid var(--border-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.35rem, 5.2vw, 3.85rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
+    }
+
+    .hero-title span {
+      background: linear-gradient(120deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 1.04rem;
+      margin-bottom: 24px;
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 480px;
+    }
+
+    .stat-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      backdrop-filter: blur(12px);
+    }
+
+    .stat-val {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--accent);
+      font-family: var(--font-mono);
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* 3D Scroll-Driven Cylindrical Project Carousel */
+    #projects {
+      padding: 40px 0 24px;
+    }
+
+    .cylinder-runway {
+      height: 220vh;
+      position: relative;
+    }
+
+    .cylinder-sticky {
+      position: sticky;
+      top: 72px;
+      height: calc(100vh - 90px);
+      min-height: 540px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .cylinder-stage {
+      position: relative;
+      width: 100%;
+      height: 360px;
+      perspective: 1200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 8px 0 18px;
+    }
+
+    .cylinder-ring {
+      position: relative;
+      width: 320px;
+      height: 330px;
+      transform-style: preserve-3d;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .cyl-card {
+      position: absolute;
+      inset: 0;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45);
+      backface-visibility: hidden;
+      pointer-events: none;
+      opacity: 0.42;
+      transition: opacity 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .cyl-card.is-active {
+      pointer-events: auto;
+      opacity: 1;
+      border-color: var(--accent);
+      box-shadow: 0 20px 50px var(--accent-glow);
+    }
+
+    .cyl-tag {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .cyl-title {
+      font-size: 1.24rem;
+      font-weight: 700;
+      margin: 6px 0 8px;
+    }
+
+    .cyl-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .cyl-tech {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 12px 0;
+    }
+
+    .pill {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: rgba(148, 163, 184, 0.12);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+    }
+
+    .cyl-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .cyl-actions .btn,
+    .cyl-actions .gh-link {
+      flex: 1;
+      padding: 8px 10px;
+      font-size: 0.82rem;
+    }
+
+    .cyl-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .cyl-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .cyl-pill-btn {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      border: none;
+      background: rgba(148, 163, 184, 0.35);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .cyl-pill-btn.active {
+      width: 26px;
+      background: var(--accent);
+    }
+
+    /* Skills Section */
+    .skills-layout {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .globe-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      backdrop-filter: blur(14px);
+      text-align: center;
+    }
+
+    #skill-globe {
+      position: relative;
+      width: 280px;
+      height: 280px;
+      margin: 0 auto;
+      cursor: grab;
+      user-select: none;
+      touch-action: none;
+    }
+
+    #skill-globe:active {
+      cursor: grabbing;
+    }
+
+    .globe-tag {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-main);
+      white-space: nowrap;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border-subtle);
+      pointer-events: none;
+      will-change: transform, opacity;
+    }
+
+    .filter-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .tab-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active,
+    .tab-btn:hover {
+      color: #040814;
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .skill-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      backdrop-filter: blur(12px);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    .skill-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    .skill-pct {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+    }
+
+    .skill-bar {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.16);
+      overflow: hidden;
+    }
+
+    .skill-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    }
+
+    /* Interactive Arch/Hyprland Terminal */
+    .terminal-window {
+      background: rgba(6, 10, 22, 0.88);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .term-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 16px;
+      background: rgba(15, 23, 42, 0.9);
+      border-bottom: 1px solid var(--border-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .term-dots {
+      display: flex;
+      gap: 7px;
+    }
+
+    .term-dots span {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+    }
+
+    .term-body {
+      padding: 16px;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      min-height: 220px;
+      max-height: 310px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+      line-height: 1.55;
+    }
+
+    .term-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 0 16px 12px;
+    }
+
+    .chip-btn {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(30, 41, 59, 0.65);
+      color: var(--accent);
+      cursor: pointer;
+    }
+
+    .chip-btn:hover {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.14);
+    }
+
+    .term-input-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(10, 15, 30, 0.85);
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+    }
+
+    .term-prompt {
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .term-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: var(--text-main);
+      font-family: var(--font-mono);
+      font-size: 0.86rem;
+    }
+
+    /* 2-Column Milestones Bento Grid */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .bento-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      backdrop-filter: blur(14px);
+    }
+
+    .bento-date {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .bento-card h3 {
+      font-size: 1.06rem;
+      margin-bottom: 6px;
+    }
+
+    .bento-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* GitHub Showcase */
+    .gh-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .gh-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 14px;
+    }
+
+    .repo-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      backdrop-filter: blur(12px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .repo-card h4 {
+      font-size: 1rem;
+      color: var(--text-main);
+    }
+
+    .repo-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .repo-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact Form */
+    .contact-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      backdrop-filter: blur(14px);
+      max-width: 680px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .field {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(5, 8, 20, 0.72);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    .field:focus {
+      border-color: var(--accent);
+    }
+
+    textarea.field {
+      min-height: 110px;
+      resize: vertical;
+      margin-bottom: 14px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 28px 0 42px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(2, 6, 18, 0.78);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 540px;
+      background: #0b1228;
+      border: 1px solid var(--accent);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+      border-radius: 8px;
+      width: 36px;
+      height: 36px;
+      cursor: pointer;
+      font-size: 1.1rem;
+    }
+
+    /* Toast */
+    #toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 100;
+      background: rgba(10, 18, 38, 0.94);
+      border: 1px solid var(--accent);
+      color: var(--text-main);
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+    }
+
+    #toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .skills-layout {
+        grid-template-columns: 1fr;
+      }
+      .bento-grid,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .side-dots {
+        display: none;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .cylinder-ring {
+        width: 286px;
+        height: 326px;
+      }
+      .hero-stats {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
 <body>
-<header class="topbar"><a class="brand" href="#">ZEN<span>Y</span>XSA</a><nav><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav><div class="status">BUILDING IN PUBLIC</div></header>
-<main>
-<section class="hero" id="home"><div class="scene"><canvas id="world" aria-label="Interactive 3D blue-haired anime character"></canvas>
-<div class="anime-avatar" id="animeAvatar" aria-label="Blue-haired anime boy, animated 3D-style character">
- <div class="avatar-aura"></div><div class="avatar-orbit orbit-one"></div><div class="avatar-orbit orbit-two"></div>
- <div class="boy">
-  <div class="back-hair"></div><div class="neck"></div><div class="hoodie"><i></i><b></b><span></span></div>
-  <div class="head">
-   <div class="ear ear-left"></div><div class="ear ear-right"></div><div class="face">
-    <div class="brow brow-left"></div><div class="brow brow-right"></div>
-    <div class="eye eye-left"><i></i><b></b></div><div class="eye eye-right"><i></i><b></b></div>
-    <div class="nose"></div><div class="mouth"></div>
-   </div>
-   <div class="hair-cap"></div>
-   <i class="lock l1"></i><i class="lock l2"></i><i class="lock l3"></i><i class="lock l4"></i><i class="lock l5"></i><i class="lock l6"></i><i class="lock l7"></i><i class="lock l8"></i><i class="lock l9"></i>
+  <!-- Dual-Layer Atmospheric Background -->
+  <canvas id="bg-2d" aria-hidden="true"></canvas>
+  <canvas id="bg-3d" aria-hidden="true"></canvas>
+  <div class="bg-vignette" aria-hidden="true"></div>
+
+  <!-- Matrix Rain Overlay -->
+  <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+  <button id="matrix-exit-btn" type="button">Exit Matrix (ESC)</button>
+
+  <!-- Right-side Navigation Dots -->
+  <nav class="side-dots" aria-label="Section indicators">
+    <a class="side-dot active" href="#hero" title="Home"></a>
+    <a class="side-dot" href="#projects" title="Projects"></a>
+    <a class="side-dot" href="#skills" title="Skills"></a>
+    <a class="side-dot" href="#terminal" title="Terminal"></a>
+    <a class="side-dot" href="#milestones" title="Milestones"></a>
+    <a class="side-dot" href="#github" title="GitHub"></a>
+    <a class="side-dot" href="#contact" title="Contact"></a>
+  </nav>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="#hero">
+        <span class="brand-dot"></span>
+        <span>zenyxsa<span style="color:var(--accent)">.dev</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#terminal">Terminal</a>
+        <a href="#milestones">Milestones</a>
+        <a href="#github">GitHub</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="mood-hud" role="group" aria-label="Theme mood switcher">
+        <button class="mood-btn active" data-set-theme="cyan" title="Cyber Cyan"></button>
+        <button class="mood-btn" data-set-theme="violet" title="Midnight Violet"></button>
+        <button class="mood-btn" data-set-theme="crimson" title="Crimson Pulse"></button>
+        <button class="mood-btn" data-set-theme="emerald" title="Matrix Emerald"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span>●</span> ARCH LINUX / NIRI • CYBERSECURITY • 3D WEB
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span>Rishabh Kumar</span>
+          </h1>
+          <p class="hero-desc">
+            Developer, cybersecurity aspirant, and custom Linux environment builder operating as
+            <strong>@zenyxsa</strong>. Crafting interactive WebGL experiences, Wayland desktop shells,
+            and security-focused software.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore 3D Projects</a>
+            <a class="gh-link btn-ghost" href="https://github.com/zenyxsa" target="_blank" rel="noopener noreferrer">
+              View on GitHub ↗
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card">
+              <div class="stat-val">6+</div>
+              <div class="stat-label">Featured Builds</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-val">Arch</div>
+              <div class="stat-label">Hyprland / Niri</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-val">2027</div>
+              <div class="stat-label">BCA Graduating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Cylindrical Project Carousel -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">// 01. Interactive Showcase</span>
+          <h2 class="section-title">3D Cylindrical Project Deck</h2>
+          <p class="section-sub">Scroll to rotate the cylinder in 3D space, or use the controls below to inspect each project.</p>
+        </div>
+      </div>
+      <div class="cylinder-runway" id="cylinder-runway">
+        <div class="cylinder-sticky">
+          <div class="cylinder-stage">
+            <div class="cylinder-ring" id="cylinder-ring"></div>
+          </div>
+          <div class="cyl-controls">
+            <button class="btn btn-ghost" id="cyl-prev" type="button">← Prev</button>
+            <div class="cyl-pills" id="cyl-pills"></div>
+            <button class="btn btn-ghost" id="cyl-next" type="button">Next →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">// 02. Technical Stack</span>
+          <h2 class="section-title">Interactive Skill Globe & Matrix</h2>
+          <p class="section-sub">Drag the 3D sphere or filter cards by discipline.</p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="globe-box">
+            <div id="skill-globe" aria-label="Interactive 3D skill sphere"></div>
+            <p style="font-size:0.78rem; color:var(--text-muted); margin-top:6px;">Drag to rotate 3D stack</p>
+          </div>
+
+          <div>
+            <div class="filter-tabs" id="skill-tabs">
+              <button class="tab-btn active" data-filter="all" type="button">All</button>
+              <button class="tab-btn" data-filter="languages" type="button">Languages</button>
+              <button class="tab-btn" data-filter="systems" type="button">Systems & Security</button>
+              <button class="tab-btn" data-filter="creative" type="button">Web & Creative</button>
+            </div>
+            <div class="skills-grid" id="skills-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Arch / Hyprland Terminal -->
+    <section id="terminal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">// 03. Live Shell</span>
+          <h2 class="section-title">Arch / Wayland Terminal</h2>
+          <p class="section-sub">Run commands or click quick-chips. Try <code>matrix</code> for a full-screen effect.</p>
+        </div>
+
+        <div class="terminal-window">
+          <div class="term-bar">
+            <div class="term-dots">
+              <span style="background:#ef4444"></span>
+              <span style="background:#f59e0b"></span>
+              <span style="background:#22c55e"></span>
+            </div>
+            <span>zenyxsa@archlinux: ~ (niri-wayland)</span>
+          </div>
+          <div class="term-body" id="term-output"></div>
+          <div class="term-chips">
+            <button class="chip-btn" data-cmd="neofetch" type="button">neofetch</button>
+            <button class="chip-btn" data-cmd="whoami" type="button">whoami</button>
+            <button class="chip-btn" data-cmd="projects" type="button">projects</button>
+            <button class="chip-btn" data-cmd="skills" type="button">skills</button>
+            <button class="chip-btn" data-cmd="matrix" type="button">matrix</button>
+            <button class="chip-btn" data-cmd="clear" type="button">clear</button>
+          </div>
+          <form class="term-input-row" id="term-form">
+            <span class="term-prompt">zenyxsa@archlinux:~$</span>
+            <input class="term-input" id="term-input" type="text" autocomplete="off" placeholder="Type 'help' and press Enter..." />
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Milestones & Experience -->
+    <section id="milestones">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">// 04. Journey</span>
+          <h2 class="section-title">Milestones & Experience</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card">
+            <div class="bento-date">2024 — 2027 (Expected)</div>
+            <h3>BCA in Computer Science — IPEC (CCSU)</h3>
+            <p>Focusing on systems programming, computer networks, cloud fundamentals, and offensive/defensive cybersecurity.</p>
+          </article>
+          <article class="bento-card">
+            <div class="bento-date">2026 • Virtual Internship</div>
+            <h3>ServiceNow Virtual Internship (SmartBridge)</h3>
+            <p>Completed platform administration and workflow automation modules via NowLearning.</p>
+          </article>
+          <article class="bento-card">
+            <div class="bento-date">Oct — Dec 2025 • Freelance</div>
+            <h3>Freelance Web & Graphic Designer (Fiverr)</h3>
+            <p>Delivered custom websites, brand visuals, and consulting for independent clients.</p>
+          </article>
+          <article class="bento-card">
+            <div class="bento-date">2025 — 2026 • Hackathons & Events</div>
+            <h3>HackShastra & Ignite Room Honors</h3>
+            <p>Graphic design volunteer for HackShastra at IPEC, Ignite Room honors certificate, and IBM SkillsBuild workshop attendee.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live GitHub Showcase -->
+    <section id="github">
+      <div class="container">
+        <div class="gh-toolbar">
+          <div class="section-header" style="margin-bottom:0;">
+            <span class="section-kicker">// 05. Open Source</span>
+            <h2 class="section-title">Live GitHub (@zenyxsa)</h2>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button class="btn btn-ghost" id="copy-gh-btn" type="button">Copy Link</button>
+            <a class="gh-link btn-primary" href="https://github.com/zenyxsa" target="_blank" rel="noopener noreferrer">
+              View on GitHub ↗
+            </a>
+          </div>
+        </div>
+        <div class="gh-grid" id="gh-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">// 06. Connect</span>
+          <h2 class="section-title">Let's Build Something</h2>
+          <p class="section-sub">Open to cybersecurity collaborations, Linux/Wayland projects, and interactive 3D web builds.</p>
+        </div>
+
+        <form class="contact-card" id="contact-form">
+          <div class="form-grid">
+            <input class="field" type="text" id="c-name" placeholder="Your Name" required />
+            <input class="field" type="email" id="c-email" placeholder="Your Email" required />
+          </div>
+          <textarea class="field" id="c-msg" placeholder="Tell me about your project or idea..." required></textarea>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <a class="gh-link btn-ghost" href="https://github.com/zenyxsa" target="_blank" rel="noopener noreferrer">
+              GitHub Profile ↗
+            </a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Rishabh Kumar (@zenyxsa). Built with Three.js & Vanilla CSS.</span>
+      <a class="gh-link btn-ghost" href="https://github.com/zenyxsa" target="_blank" rel="noopener noreferrer" style="min-height:44px; padding:8px 14px;">
+        github.com/zenyxsa ↗
+      </a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <span class="cyl-tag" id="modal-tag"></span>
+          <h3 id="modal-title" style="font-size:1.35rem; margin-top:4px;"></h3>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <p id="modal-desc" style="color:var(--text-muted); margin-bottom:14px; font-size:0.95rem;"></p>
+      <div class="cyl-tech" id="modal-tech"></div>
+      <div style="margin-top:18px; display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="gh-link btn-primary" id="modal-gh" href="https://github.com/zenyxsa" target="_blank" rel="noopener noreferrer">
+          View on GitHub ↗
+        </a>
+        <button class="btn btn-ghost" id="modal-close-2" type="button">Close</button>
+      </div>
+    </div>
   </div>
-  <div class="earring"></div>
- </div>
- <div class="avatar-spark s1"></div><div class="avatar-spark s2"></div><div class="avatar-spark s3"></div>
-</div></div><div class="hero-copy"><div class="eyebrow mono"><i></i> DEVELOPER · OPEN SOURCE · LINUX</div><h1><span>ZENYXSA</span></h1><p class="sub">Exploring the space between code and creativity.<br>Building tools, tweaking systems, and turning curious ideas into real projects.</p><div class="hero-actions"><a class="btn primary" href="#work">EXPLORE MY WORK ↘</a><a class="btn" href="https://github.com/zenyxsa" target="_blank" rel="noreferrer">GITHUB ↗</a></div><div class="hint">MEET THE AVATAR · MOVE TO INTERACT</div></div></section>
-<section class="section" id="work"><div class="section-head"><div><div class="mono">01 / SELECTED BUILDS</div><h2>Things I've been making.</h2></div><p class="section-intro">A few experiments and projects from my corner of the internet. Open-source first, always evolving.</p></div>
-<div class="grid">
-<article class="project" style="--glow:#65eaff"><div class="num">01 — SECURITY</div><h3>GhostSec</h3><p>A Python-based security toolkit exploring URL risk analysis and OSINT workflows.</p><div class="tags"><span>PYTHON</span><span>OSINT</span><span>SECURITY</span></div><a href="https://github.com/zenyxsa/ghostsec" target="_blank" rel="noreferrer">VIEW REPOSITORY ↗</a></article>
-<article class="project" style="--glow:#b68cff"><div class="num">02 — DESKTOP</div><h3>Zen NiriDots</h3><p>A personal Linux desktop setup focused on a clean, expressive Wayland workflow.</p><div class="tags"><span>NIRI</span><span>LINUX</span><span>SHELL</span></div><a href="https://github.com/zenyxsa/zen-niridots" target="_blank" rel="noreferrer">VIEW REPOSITORY ↗</a></article>
-<article class="project" style="--glow:#6cf4c2"><div class="num">03 — ANDROID</div><h3>Zenkai Pop</h3><p>A lightweight customization project with a focus on smooth visuals and practical performance.</p><div class="tags"><span>ANDROID</span><span>UI</span><span>OPTIMIZATION</span></div><a href="https://github.com/zenyxsa/zenkai-pop" target="_blank" rel="noreferrer">VIEW REPOSITORY ↗</a></article>
-<article class="project" style="--glow:#7b91ff"><div class="num">04 — PERSONALIZATION</div><h3>ZenWall</h3><p>Wallpaper and desktop personalization experiments for a more personal workspace.</p><div class="tags"><span>DESKTOP</span><span>DESIGN</span></div><a href="https://github.com/zenyxsa" target="_blank" rel="noreferrer">EXPLORE PROJECTS ↗</a></article>
-<article class="project" style="--glow:#ff9bd7"><div class="num">05 — MUSIC</div><h3>Zenify</h3><p>A music app experiment built around extensions and a customizable listening experience.</p><div class="tags"><span>ANDROID</span><span>MUSIC</span></div><a href="https://github.com/zenyxsa/Zenify" target="_blank" rel="noreferrer">VIEW REPOSITORY ↗</a></article>
-<article class="project" style="--glow:#ffc878"><div class="num">06 — EXPERIMENTS</div><h3>More in the lab</h3><p>Small tools, prototypes, and ideas that might turn into something bigger.</p><div class="tags"><span>RUST</span><span>PYTHON</span><span>WEB</span></div><a href="https://github.com/zenyxsa?tab=repositories" target="_blank" rel="noreferrer">ALL REPOSITORIES ↗</a></article>
-</div></section>
-<section class="section" id="about"><div class="section-head"><div><div class="mono">02 / THE HUMAN BEHIND THE CODE</div><h2>Curiosity is the engine.</h2></div></div><div class="about-grid"><div class="glass"><div class="mono">ABOUT ME</div><p>I'm a developer and open-source enthusiast interested in Linux, cybersecurity, software, and creative interfaces. I enjoy understanding how things work, customizing my environment, and building projects that solve problems or simply make technology more fun to use.</p><p>Currently learning, experimenting, and shipping one improvement at a time.</p><div class="stack"><span>PYTHON</span><span>RUST</span><span>C / C++</span><span>JAVA</span><span>HTML / CSS</span><span>LINUX</span><span>GIT</span><span>WAYLAND</span></div></div><div class="glass terminal"><div><b>latios@zenyxsa</b>:~$ neofetch</div><div>OS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em>Arch Linux</em></div><div>WM&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em>Niri · Wayland</em></div><div>FOCUS&nbsp;&nbsp; <em>Open source / Security</em></div><div>STATUS&nbsp; <b>Always learning_</b></div><br><div><b>latios@zenyxsa</b>:~$ <em>echo "hello, world"</em></div><div>hello, world<span style="animation:blink 1s steps(2) infinite">_</span></div></div></div></section>
-<section class="section" id="contact"><div class="glass contact"><div><div class="mono">03 / CONNECT</div><h2>Have an idea?<br>Let's build something.</h2><p class="section-intro">Find me around the open-source ecosystem.</p></div><div class="links"><a href="https://github.com/zenyxsa" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.instagram.com/latiosmv/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a></div></div></section>
-</main><footer>DESIGNED IN THE DIGITAL VOID · © <span id="year"></span> ZENYXSA</footer><button class="scrolltop" id="up" aria-label="Back to top">↑</button>
-<style>@keyframes blink{50%{opacity:0}}</style>
-<script type="module">
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
-const canvas=document.querySelector('#world'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-try{
-const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.setSize(innerWidth,innerHeight);renderer.toneMapping=THREE.ACESFilmicToneMapping;
-const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(34,innerWidth/innerHeight,.1,100);camera.position.z=innerWidth<760?11.5:10;
-scene.add(new THREE.HemisphereLight(0xc8e7ff,0x15102e,2));const key=new THREE.DirectionalLight(0x9deeff,3);key.position.set(3,5,7);scene.add(key);const rim=new THREE.PointLight(0x277bff,45,18);rim.position.set(-3,2,-1);scene.add(rim);const violet=new THREE.PointLight(0x9c63ff,24,15);violet.position.set(3,-2,3);scene.add(violet);
-const avatar=new THREE.Group();scene.add(avatar);
-const mat=(color,roughness=.4,metalness=0)=>new THREE.MeshPhysicalMaterial({color,roughness,metalness,clearcoat:.55});
-const skin=mat(0xffd3bd,.58),hair=mat(0x087be8,.28,.2),cyan=mat(0x38c7ff,.3,.2),hood=mat(0x17284d,.65,.12),dark=mat(0x11182e,.5),white=mat(0xf7faff,.25),iris=mat(0x28aaff,.18,.1),black=mat(0x071326,.25),glow=new THREE.MeshBasicMaterial({color:0x63eaff});
-function ball(parent,m,p,sc){const o=new THREE.Mesh(new THREE.SphereGeometry(1,32,24),m);o.position.set(...p);o.scale.set(...sc);parent.add(o);return o}
-function spike(parent,from,to,r,m){const A=new THREE.Vector3(...from),B=new THREE.Vector3(...to),d=B.clone().sub(A),o=new THREE.Mesh(new THREE.ConeGeometry(r,d.length(),9),m);o.position.copy(A.add(B).multiplyScalar(.5));o.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());parent.add(o)}
-// Hoodie bust, collar and neck
-ball(avatar,hood,[0,-1.28,0],[1.48,.9,.64]);ball(avatar,hood,[0,-.83,.05],[.66,.7,.58]);ball(avatar,dark,[0,-.72,.57],[.39,.16,.12]);ball(avatar,skin,[0,-.18,.02],[.34,.55,.34]);
-const head=new THREE.Group();head.position.y=.76;avatar.add(head);ball(head,skin,[0,0,0],[.78,1.02,.68]);ball(head,skin,[-.77,-.05,-.01],[.16,.25,.16]);ball(head,skin,[.77,-.05,-.01],[.16,.25,.16]);
-// Voluminous electric-blue hair, swept spikes and layered fringe
-ball(head,hair,[0,.52,-.015],[.83,.58,.72]);ball(head,hair,[0,.12,-.43],[.79,.88,.45]);
-spike(head,[-.58,.62,.04],[-1.05,1.22,-.02],.34,hair);spike(head,[-.22,.88,.08],[-.43,1.48,-.04],.34,cyan);spike(head,[.12,.91,.04],[.18,1.56,-.06],.37,hair);spike(head,[.43,.77,.03],[.86,1.31,-.03],.34,cyan);spike(head,[.61,.48,.04],[1.13,.79,-.02],.28,hair);spike(head,[-.63,.25,.16],[-1.02,.51,.02],.25,cyan);spike(head,[.62,.22,.16],[1.02,.46,.04],.25,hair);
-spike(head,[-.48,.63,.56],[-.58,-.18,.58],.27,hair);spike(head,[-.15,.77,.63],[-.24,-.28,.65],.3,cyan);spike(head,[.17,.78,.63],[.12,-.14,.67],.28,hair);spike(head,[.45,.62,.54],[.53,-.22,.54],.26,cyan);
-// Expressive anime eyes
-for(const x of [-.31,.31]){ball(head,dark,[x,-.12,.604],[.205,.17,.095]);ball(head,white,[x,-.13,.65],[.17,.125,.075]);ball(head,iris,[x+.015,-.14,.715],[.082,.095,.035]);ball(head,black,[x+.018,-.14,.742],[.04,.065,.02]);ball(head,white,[x-.012,-.105,.76],[.025,.03,.012]);spike(head,[x-.17,.12,.59],[x+.02,.17,.62],.075,hair)}
-ball(head,skin,[0,-.31,.67],[.045,.075,.045]);const smile=new THREE.Mesh(new THREE.TorusGeometry(.09,.012,8,24,Math.PI),new THREE.MeshBasicMaterial({color:0xa95e70}));smile.position.set(0,-.48,.65);smile.rotation.z=Math.PI;head.add(smile);
-const collar=new THREE.Mesh(new THREE.TorusGeometry(.43,.09,12,48,.95*Math.PI),dark);collar.position.set(0,-.83,.47);collar.rotation.x=Math.PI/2;avatar.add(collar);for(const x of [-.16,.16]){const c=new THREE.Mesh(new THREE.CylinderGeometry(.012,.012,.46,8),glow);c.position.set(x,-1.18,.64);avatar.add(c)}ball(head,glow,[.79,-.22,.08],[.045,.07,.04]);
-// Floating holographic orbital rings and starfield
-const ring=new THREE.Mesh(new THREE.TorusGeometry(1.55,.009,8,160),new THREE.MeshBasicMaterial({color:0x54dfff,transparent:true,opacity:.55}));ring.position.z=-.8;ring.rotation.set(1.2,.2,-.28);avatar.add(ring);
-const ring2=new THREE.Mesh(new THREE.TorusGeometry(1.85,.006,8,160),new THREE.MeshBasicMaterial({color:0x9b83ff,transparent:true,opacity:.38}));ring2.position.z=-.9;ring2.rotation.set(1.6,.8,.2);avatar.add(ring2);
-const arr=new Float32Array(2250);for(let i=0;i<750;i++){arr[i*3]=(Math.random()-.5)*17;arr[i*3+1]=(Math.random()-.5)*11;arr[i*3+2]=(Math.random()-.5)*9-2}const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(arr,3));const stars=new THREE.Points(pg,new THREE.PointsMaterial({color:0x8ccfff,size:.018,transparent:true,opacity:.8}));scene.add(stars);
-function layout(){const mobile=innerWidth<760;avatar.position.set(mobile?0:2.05,-.05,0);avatar.scale.setScalar(mobile?.78:1.08);camera.position.set(0,.05,mobile?11.5:10);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)}layout();
-let mx=0,my=0,sx=0,sy=0,drag=false,last=0,spin=0;canvas.addEventListener('pointerdown',e=>{drag=true;last=e.clientX;canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointerup',()=>drag=false);canvas.addEventListener('pointercancel',()=>drag=false);canvas.addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;if(drag){spin+=(e.clientX-last)*.006;last=e.clientX}});
-const clock=new THREE.Clock();function draw(){requestAnimationFrame(draw);const t=clock.getElapsedTime();sx+=(mx-sx)*.035;sy+=(my-sy)*.035;avatar.rotation.y=Math.sin(t*.42)*.07+sx*.25+spin;avatar.rotation.x=Math.sin(t*.55)*.025+sy*.08;head.rotation.z=Math.sin(t*.7)*.018;head.rotation.y=Math.sin(t*.5)*.035+sx*.08;ring.rotation.z+=.0018;ring2.rotation.y+=.0011;stars.rotation.y=t*.006;avatar.position.y=-.05+Math.sin(t*1.15)*.035;camera.lookAt(0,0,0);renderer.render(scene,camera)}
-if(!reduce)draw();else renderer.render(scene,camera);addEventListener('resize',()=>{layout();renderer.render(scene,camera)});
-}catch(e){canvas.style.display='none';console.warn('3D avatar unavailable; portfolio remains accessible.',e)}
-</script>
-<script>
-document.querySelector('#year').textContent=new Date().getFullYear();const up=document.querySelector('#up');addEventListener('scroll',()=>up.style.display=scrollY>500?'block':'none');up.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
-</script>
-<script>
-(()=>{const a=document.querySelector('#animeAvatar');if(!a||matchMedia('(prefers-reduced-motion: reduce)').matches)return;let x=0,y=0,tx=0,ty=0;addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5)*10;ty=(e.clientY/innerHeight-.5)*-7});function tick(){x+=(tx-x)*.04;y+=(ty-y)*.04;a.querySelector('.boy').style.rotate=y+'deg '+x+'deg 0deg';requestAnimationFrame(tick)}tick()})();
-</script></body></html>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const isMobile = window.innerWidth < 768;
+
+      const THEME_HEX = {
+        cyan:    { primary: 0x38bdf8, secondary: 0x818cf8, css: "#38bdf8" },
+        violet:  { primary: 0xa78bfa, secondary: 0xf472b6, css: "#a78bfa" },
+        crimson: { primary: 0xf43f5e, secondary: 0xfb7185, css: "#f43f5e" },
+        emerald: { primary: 0x34d399, secondary: 0x22d3ee, css: "#34d399" }
+      };
+      let currentTheme = "cyan";
+      let threeThemeUpdater = null;
+
+      /* ---------------- Toast Helper ---------------- */
+      function showToast(msg) {
+        const el = document.getElementById("toast");
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add("show");
+        clearTimeout(el._t);
+        el._t = setTimeout(() => el.classList.remove("show"), 2600);
+      }
+
+      /* ---------------- Theme Switcher ---------------- */
+      try {
+        document.querySelectorAll(".mood-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const theme = btn.getAttribute("data-set-theme");
+            if (!THEME_HEX[theme]) return;
+            currentTheme = theme;
+            document.documentElement.setAttribute("data-theme", theme);
+            document.querySelectorAll(".mood-btn").forEach((b) => b.classList.toggle("active", b === btn));
+            if (typeof threeThemeUpdater === "function") threeThemeUpdater(theme);
+          });
+        });
+      } catch (e) { console.warn("Theme switcher error:", e); }
+
+      /* ---------------- Layer 1: Immediate 2D Atmospheric Background ---------------- */
+      try {
+        const c2d = document.getElementById("bg-2d");
+        const ctx = c2d.getContext("2d");
+        let w = 0, h = 0;
+        const bokeh = [];
+        const buildings = [];
+
+        function resize2D() {
+          w = c2d.width = window.innerWidth;
+          h = c2d.height = window.innerHeight;
+          buildings.length = 0;
+          let x = -20;
+          while (x < w + 40) {
+            const bw = 28 + Math.random() * 58;
+            const bh = h * (0.14 + Math.random() * 0.28);
+            buildings.push({ x, w: bw, h: bh, lights: Math.floor(Math.random() * 8) + 2 });
+            x += bw - 4;
+          }
+        }
+        resize2D();
+        window.addEventListener("resize", resize2D);
+
+        const count = isMobile ? 22 : 46;
+        for (let i = 0; i < count; i++) {
+          bokeh.push({
+            x: Math.random() * window.innerWidth,
+            y: Math.random() * window.innerHeight,
+            r: 1.5 + Math.random() * 4.5,
+            vy: -0.15 - Math.random() * 0.35,
+            vx: (Math.random() - 0.5) * 0.18,
+            a: 0.12 + Math.random() * 0.38
+          });
+        }
+
+        function draw2D(t) {
+          const grad = ctx.createLinearGradient(0, 0, 0, h);
+          grad.addColorStop(0, "#040713");
+          grad.addColorStop(0.52, "#0c1430");
+          grad.addColorStop(1, "#121330");
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, w, h);
+
+          // Twilight moon / horizon halo
+          const mx = w * 0.72, my = h * 0.34;
+          const halo = ctx.createRadialGradient(mx, my, 12, mx, my, Math.max(w, h) * 0.42);
+          halo.addColorStop(0, "rgba(129, 140, 248, 0.28)");
+          halo.addColorStop(0.4, "rgba(56, 189, 248, 0.10)");
+          halo.addColorStop(1, "rgba(5, 8, 20, 0)");
+          ctx.fillStyle = halo;
+          ctx.fillRect(0, 0, w, h);
+
+          // Soft diagonal light rays
+          ctx.save();
+          ctx.globalAlpha = 0.06;
+          ctx.fillStyle = THEME_HEX[currentTheme].css;
+          for (let i = 0; i < 3; i++) {
+            const rx = w * (0.45 + i * 0.18) + Math.sin(t * 0.0003 + i) * 24;
+            ctx.beginPath();
+            ctx.moveTo(rx, 0);
+            ctx.lineTo(rx + 110, 0);
+            ctx.lineTo(rx - 140, h);
+            ctx.lineTo(rx - 250, h);
+            ctx.closePath();
+            ctx.fill();
+          }
+          ctx.restore();
+
+          // Distant cyberpunk skyline silhouette
+          ctx.fillStyle = "rgba(6, 10, 24, 0.85)";
+          buildings.forEach((b) => {
+            ctx.fillRect(b.x, h - b.h, b.w, b.h);
+            ctx.fillStyle = "rgba(56, 189, 248, 0.16)";
+            for (let k = 0; k < b.lights; k++) {
+              const lx = b.x + 6 + ((k * 13) % Math.max(10, b.w - 14));
+              const ly = h - b.h + 12 + ((k * 23) % Math.max(20, b.h - 24));
+              ctx.fillRect(lx, ly, 4, 3);
+            }
+            ctx.fillStyle = "rgba(6, 10, 24, 0.85)";
+          });
+
+          // Floating bokeh particles
+          bokeh.forEach((p) => {
+            if (!reducedMotion) {
+              p.y += p.vy;
+              p.x += p.vx;
+              if (p.y < -10) p.y = h + 10;
+              if (p.x < -10) p.x = w + 10;
+              if (p.x > w + 10) p.x = -10;
+            }
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(186, 230, 253, ${p.a})`;
+            ctx.fill();
+          });
+
+          if (!reducedMotion && !document.hidden) {
+            requestAnimationFrame(draw2D);
+          }
+        }
+        requestAnimationFrame(draw2D);
+      } catch (e) { console.warn("2D BG error:", e); }
+
+      /* ---------------- Layer 2: Non-Blocking Three.js 3D Anime Boy Centerpiece ---------------- */
+      function loadScript(src) {
+        return new Promise((resolve, reject) => {
+          const s = document.createElement("script");
+          s.src = src;
+          s.async = true;
+          s.onload = resolve;
+          s.onerror = reject;
+          document.head.appendChild(s);
+        });
+      }
+
+      function initThreeScene() {
+        try {
+          if (typeof THREE === "undefined") return;
+          const canvas = document.getElementById("bg-3d");
+          const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: !isMobile, powerPreference: "high-performance" });
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isMobile ? 1.5 : 2));
+          renderer.setSize(window.innerWidth, window.innerHeight);
+          renderer.toneMapping = THREE.ACESFilmicToneMapping;
+          renderer.toneMappingExposure = 1.1;
+
+          const scene = new THREE.Scene();
+          scene.fog = new THREE.FogExp2(0x070b1a, 0.042);
+
+          const camera = new THREE.PerspectiveCamera(40, window.innerWidth / window.innerHeight, 0.1, 80);
+          camera.position.set(0, 1.35, isMobile ? 6.8 : 5.4);
+
+          // Cinematic Lighting
+          const hemi = new THREE.HemisphereLight(0x8fa8ff, 0x0b1024, 0.9);
+          scene.add(hemi);
+
+          const keyLight = new THREE.DirectionalLight(0xe0ecff, 1.25);
+          keyLight.position.set(-2.5, 4.2, 4.0);
+          scene.add(keyLight);
+
+          const rimLight = new THREE.PointLight(THEME_HEX[currentTheme].primary, 3.8, 16);
+          rimLight.position.set(2.8, 2.2, -1.6);
+          scene.add(rimLight);
+
+          const fillLight = new THREE.PointLight(THEME_HEX[currentTheme].secondary, 2.2, 14);
+          fillLight.position.set(-2.6, 0.9, 1.6);
+          scene.add(fillLight);
+
+          // Procedural Glossy Anime Eye Texture
+          function makeEyeTexture(hexStr) {
+            const c = document.createElement("canvas");
+            c.width = 128; c.height = 128;
+            const g = c.getContext("2d");
+            g.fillStyle = "#080d1e";
+            g.fillRect(0, 0, 128, 128);
+            const rg = g.createRadialGradient(64, 72, 8, 64, 64, 54);
+            rg.addColorStop(0, "#0b1126");
+            rg.addColorStop(0.32, hexStr);
+            rg.addColorStop(0.72, "#1e3a8a");
+            rg.addColorStop(1, "#060916");
+            g.fillStyle = rg;
+            g.beginPath();
+            g.arc(64, 64, 52, 0, Math.PI * 2);
+            g.fill();
+            // Pupil
+            g.fillStyle = "#050712";
+            g.beginPath();
+            g.arc(64, 64, 18, 0, Math.PI * 2);
+            g.fill();
+            // Dual catchlights
+            g.fillStyle = "#ffffff";
+            g.beginPath(); g.arc(46, 44, 11, 0, Math.PI * 2); g.fill();
+            g.beginPath(); g.arc(82, 80, 5, 0, Math.PI * 2); g.fill();
+            const tex = new THREE.CanvasTexture(c);
+            tex.needsUpdate = true;
+            return tex;
+          }
+
+          // Character Root
+          const heroGroup = new THREE.Group();
+          heroGroup.position.set(isMobile ? 0.15 : 1.45, -0.35, 0);
+          scene.add(heroGroup);
+
+          const skinMat = new THREE.MeshStandardMaterial({ color: 0xf7dcc9, roughness: 0.52, metalness: 0.04 });
+          const hairMat = new THREE.MeshStandardMaterial({ color: 0x0d152c, roughness: 0.34, metalness: 0.22 });
+          const hoodieMat = new THREE.MeshStandardMaterial({ color: 0x101933, roughness: 0.72, metalness: 0.08 });
+          const accentMat = new THREE.MeshStandardMaterial({
+            color: THEME_HEX[currentTheme].primary,
+            emissive: THEME_HEX[currentTheme].primary,
+            emissiveIntensity: 1.4,
+            roughness: 0.25
+          });
+          const metalMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.3, metalness: 0.75 });
+
+          // Torso & Oversized Streetwear Hoodie
+          const torso = new THREE.Group();
+          heroGroup.add(torso);
+
+          const chest = new THREE.Mesh(new THREE.CylinderGeometry(0.56, 0.72, 1.55, 24), hoodieMat);
+          chest.position.y = 0.45;
+          torso.add(chest);
+
+          // Shoulders
+          [-0.62, 0.62].forEach((sx) => {
+            const sh = new THREE.Mesh(new THREE.SphereGeometry(0.32, 18, 18), hoodieMat);
+            sh.position.set(sx, 1.05, -0.02);
+            torso.add(sh);
+            const arm = new THREE.Mesh(new THREE.CylinderGeometry(0.21, 0.18, 1.15, 16), hoodieMat);
+            arm.position.set(sx * 1.14, 0.42, 0.06);
+            arm.rotation.z = sx > 0 ? -0.14 : 0.14;
+            torso.add(arm);
+          });
+
+          // Draped Hood Collar
+          const collar = new THREE.Mesh(new THREE.TorusGeometry(0.46, 0.14, 14, 28), hoodieMat);
+          collar.rotation.x = Math.PI * 0.46;
+          collar.position.set(0, 1.24, -0.04);
+          torso.add(collar);
+
+          // Hoodie Drawstrings + Glowing Aglets
+          [-0.14, 0.14].forEach((dx) => {
+            const cord = new THREE.Mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.48, 8), new THREE.MeshStandardMaterial({ color: 0xcbd5e1 }));
+            cord.position.set(dx, 0.92, 0.53);
+            torso.add(cord);
+            const aglet = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 0.07, 8), accentMat);
+            aglet.position.set(dx, 0.67, 0.53);
+            torso.add(aglet);
+          });
+
+          // Neck
+          const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.16, 0.34, 16), skinMat);
+          neck.position.set(0, 1.38, 0.02);
+          torso.add(neck);
+
+          // Head Group
+          const headGroup = new THREE.Group();
+          headGroup.position.set(0, 1.78, 0.04);
+          torso.add(headGroup);
+
+          // Sculpted Anime Head + Tapered Jawline
+          const cranium = new THREE.Mesh(new THREE.SphereGeometry(0.48, 28, 28), skinMat);
+          cranium.scale.set(0.95, 1.04, 0.96);
+          headGroup.add(cranium);
+
+          const jaw = new THREE.Mesh(new THREE.ConeGeometry(0.37, 0.42, 24), skinMat);
+          jaw.rotation.x = Math.PI;
+          jaw.position.set(0, -0.34, 0.06);
+          jaw.scale.set(0.92, 1, 0.85);
+          headGroup.add(jaw);
+
+          // Eyes + Eyelids for natural blinking
+          const eyeTex = makeEyeTexture(THEME_HEX[currentTheme].css);
+          const eyeMat = new THREE.MeshStandardMaterial({ map: eyeTex, roughness: 0.15, metalness: 0.1 });
+          const lids = [];
+
+          [-0.17, 0.17].forEach((ex, idx) => {
+            const eye = new THREE.Mesh(new THREE.SphereGeometry(0.095, 18, 18), eyeMat);
+            eye.scale.set(1.08, 0.82, 0.45);
+            eye.position.set(ex, -0.02, 0.41);
+            headGroup.add(eye);
+
+            // Upper lash / eyeliner
+            const lash = new THREE.Mesh(new THREE.BoxGeometry(0.21, 0.028, 0.04), hairMat);
+            lash.position.set(ex, 0.055, 0.44);
+            lash.rotation.z = idx === 0 ? 0.08 : -0.08;
+            headGroup.add(lash);
+
+            // Blinking eyelid
+            const lid = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.16, 0.05), skinMat);
+            lid.position.set(ex, 0.04, 0.435);
+            lid.scale.y = 0.02;
+            headGroup.add(lid);
+            lids.push(lid);
+
+            // Expressive angled brow
+            const brow = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.02, 0.02), hairMat);
+            brow.position.set(ex, 0.14, 0.44);
+            brow.rotation.z = idx === 0 ? -0.14 : 0.14;
+            headGroup.add(brow);
+          });
+
+          // Subtle anime smirk
+          const mouth = new THREE.Mesh(new THREE.TorusGeometry(0.055, 0.008, 8, 16, Math.PI * 0.72), new THREE.MeshStandardMaterial({ color: 0x7c4a46 }));
+          mouth.position.set(0.01, -0.22, 0.42);
+          mouth.rotation.z = Math.PI * 1.12;
+          headGroup.add(mouth);
+
+          // Layered Messy Dark-Blue/Black Anime Hair
+          const hairGroup = new THREE.Group();
+          headGroup.add(hairGroup);
+
+          const hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.515, 24, 24, 0, Math.PI * 2, 0, Math.PI * 0.62), hairMat);
+          hairCap.position.set(0, 0.05, -0.02);
+          hairGroup.add(hairCap);
+
+          const hairLocks = [];
+          const lockConfigs = [
+            // Side-swept front bangs
+            { p: [-0.24, 0.22, 0.42], r: [0.35, -0.2, 0.35], s: [0.13, 0.42, 0.1] },
+            { p: [-0.08, 0.25, 0.46], r: [0.32, 0.05, 0.18], s: [0.14, 0.45, 0.1] },
+            { p: [0.10, 0.24, 0.45],  r: [0.30, 0.18, -0.22], s: [0.14, 0.44, 0.1] },
+            { p: [0.27, 0.20, 0.40],  r: [0.32, 0.32, -0.38], s: [0.12, 0.40, 0.1] },
+            // Face-framing side locks
+            { p: [-0.42, -0.04, 0.20], r: [0.12, -0.2, 0.14], s: [0.12, 0.56, 0.12] },
+            { p: [0.42, -0.04, 0.20],  r: [0.12, 0.2, -0.14], s: [0.12, 0.56, 0.12] },
+            // Crown & back spikes
+            { p: [-0.28, 0.45, -0.08], r: [-0.35, 0, 0.45], s: [0.15, 0.48, 0.14] },
+            { p: [0.02, 0.50, -0.10],  r: [-0.42, 0, -0.08], s: [0.16, 0.52, 0.14] },
+            { p: [0.30, 0.43, -0.06],  r: [-0.35, 0, -0.45], s: [0.15, 0.46, 0.14] },
+            { p: [-0.24, 0.02, -0.42], r: [-0.4, 0, 0.22], s: [0.18, 0.58, 0.14] },
+            { p: [0.0, 0.0, -0.45],    r: [-0.35, 0, 0],    s: [0.20, 0.62, 0.14] },
+            { p: [0.24, 0.02, -0.42],  r: [-0.4, 0, -0.22], s: [0.18, 0.58, 0.14] }
+          ];
+
+          lockConfigs.forEach((cfg, idx) => {
+            const lock = new THREE.Mesh(new THREE.ConeGeometry(cfg.s[0], cfg.s[1], 10), hairMat);
+            lock.position.set(cfg.p[0], cfg.p[1], cfg.p[2]);
+            lock.rotation.set(cfg.r[0] + Math.PI, cfg.r[1], cfg.r[2]);
+            hairGroup.add(lock);
+            hairLocks.push({ mesh: lock, baseZ: cfg.r[2], phase: idx * 0.7 });
+          });
+
+          // Matte-Gunmetal Over-Ear Headphones + Glowing Halo Rings
+          const band = new THREE.Mesh(new THREE.TorusGeometry(0.54, 0.042, 12, 32, Math.PI), metalMat);
+          band.position.set(0, 0.06, 0.02);
+          headGroup.add(band);
+
+          [-0.53, 0.53].forEach((hx) => {
+            const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.15, 0.11, 20), metalMat);
+            cup.rotation.z = Math.PI / 2;
+            cup.position.set(hx, -0.02, 0.02);
+            headGroup.add(cup);
+
+            const ring = new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.014, 10, 24), accentMat);
+            ring.rotation.y = Math.PI / 2;
+            ring.position.set(hx + (hx > 0 ? 0.06 : -0.06), -0.02, 0.02);
+            headGroup.add(ring);
+          });
+
+          // Floating 3D Atmospheric Bokeh Particles
+          const pCount = isMobile ? 90 : 220;
+          const pGeo = new THREE.BufferGeometry();
+          const pPos = new Float32Array(pCount * 3);
+          for (let i = 0; i < pCount; i++) {
+            pPos[i * 3] = (Math.random() - 0.5) * 14;
+            pPos[i * 3 + 1] = (Math.random() - 0.5) * 9 + 1.2;
+            pPos[i * 3 + 2] = (Math.random() - 0.5) * 10 - 2;
+          }
+          pGeo.setAttribute("position", new THREE.BufferAttribute(pPos, 3));
+          const pMat = new THREE.PointsMaterial({
+            color: THEME_HEX[currentTheme].primary,
+            size: 0.065,
+            transparent: true,
+            opacity: 0.68
+          });
+          const particles = new THREE.Points(pGeo, pMat);
+          scene.add(particles);
+
+          // Theme Sync Hook
+          threeThemeUpdater = (theme) => {
+            const c = THEME_HEX[theme];
+            if (!c) return;
+            rimLight.color.setHex(c.primary);
+            fillLight.color.setHex(c.secondary);
+            accentMat.color.setHex(c.primary);
+            accentMat.emissive.setHex(c.primary);
+            pMat.color.setHex(c.primary);
+            eyeMat.map = makeEyeTexture(c.css);
+            eyeMat.needsUpdate = true;
+          };
+
+          // Smooth Mouse Parallax
+          let targetX = 0, targetY = 0;
+          window.addEventListener("pointermove", (e) => {
+            targetX = (e.clientX / window.innerWidth - 0.5) * 2;
+            targetY = (e.clientY / window.innerHeight - 0.5) * 2;
+          }, { passive: true });
+
+          window.addEventListener("resize", () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+          });
+
+          // Natural Blinking State
+          let nextBlink = 2.4;
+          let blinkTimer = 0;
+          let isBlinking = false;
+
+          const clock = new THREE.Clock();
+          canvas.classList.add("ready");
+
+          function animate() {
+            requestAnimationFrame(animate);
+            if (document.hidden) return;
+            const dt = Math.min(clock.getDelta(), 0.05);
+            const t = clock.elapsedTime;
+
+            if (!reducedMotion) {
+              // Subtle idle breathing
+              torso.position.y = Math.sin(t * 1.7) * 0.035;
+              // Smooth head tracking
+              headGroup.rotation.y += ((targetX * 0.28) - headGroup.rotation.y) * 0.06;
+              headGroup.rotation.x += ((targetY * 0.16) - headGroup.rotation.x) * 0.06;
+              // Gentle camera parallax + scroll depth
+              const scrollFrac = Math.min(1, window.scrollY / (document.body.scrollHeight || 1));
+              camera.position.x += ((targetX * 0.25) - camera.position.x) * 0.04;
+              camera.position.y += ((1.35 - targetY * 0.14 - scrollFrac * 0.35) - camera.position.y) * 0.04;
+              camera.lookAt(heroGroup.position.x * 0.45, 1.25 - scrollFrac * 0.25, 0);
+
+              // Subtle hair wind sway
+              hairLocks.forEach((item) => {
+                item.mesh.rotation.z = item.baseZ + Math.sin(t * 1.9 + item.phase) * 0.035;
+              });
+
+              // Randomized natural blink
+              nextBlink -= dt;
+              if (nextBlink <= 0 && !isBlinking) {
+                isBlinking = true;
+                blinkTimer = 0;
+              }
+              if (isBlinking) {
+                blinkTimer += dt * 11;
+                const s = blinkTimer < 1 ? blinkTimer : Math.max(0.02, 2 - blinkTimer);
+                lids.forEach((l) => { l.scale.y = Math.max(0.02, s); });
+                if (blinkTimer >= 2) {
+                  isBlinking = false;
+                  nextBlink = 2.2 + Math.random() * 3.4;
+                }
+              }
+
+              // Drift particles
+              particles.rotation.y = t * 0.03;
+            }
+
+            renderer.render(scene, camera);
+          }
+          animate();
+        } catch (e) {
+          console.warn("Three.js init fallback to 2D:", e);
+        }
+      }
+
+      // Lazy-load Three.js non-blockingly after first paint
+      setTimeout(() => {
+        loadScript("https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js")
+          .catch(() => loadScript("https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"))
+          .then(initThreeScene)
+          .catch(() => console.info("Running in 2D atmospheric mode."));
+      }, 120);
+
+      /* ---------------- 3D Scroll-Driven Cylindrical Project Carousel ---------------- */
+      try {
+        const PROJECTS = [
+          {
+            tag: "Wayland / Arch Linux",
+            title: "EVANGELION SHELL",
+            desc: "Custom Niri & Wayland desktop shell built on Arch Linux with animated HUD widgets, dynamic theming, and keyboard-first workflows.",
+            tech: ["Arch Linux", "Niri", "Waybar", "Shell"],
+            url: "https://github.com/zenyxsa"
+          },
+          {
+            tag: "AI / Interactive Story",
+            title: "Simu-Verse",
+            desc: "AI-driven branching story engine where every decision reshapes world state, dialogue trees, and scenario outcomes.",
+            tech: ["Python", "AI", "JavaScript", "HTML/CSS"],
+            url: "https://github.com/zenyxsa"
+          },
+          {
+            tag: "Cybersecurity",
+            title: "GhostSec Toolkit",
+            desc: "Modular network reconnaissance and defensive security learning lab crafted for Kali & Arch Linux environments.",
+            tech: ["Python", "Networking", "Kali Linux", "C++"],
+            url: "https://github.com/zenyxsa"
+          },
+          {
+            tag: "WebGL / 3D",
+            title: "3D Anime Portfolio",
+            desc: "Cinematic Three.js developer portfolio featuring a procedural 3D anime avatar, cylindrical scroll deck, and live Arch shell.",
+            tech: ["Three.js", "WebGL", "Vanilla CSS", "JS"],
+            url: "https://github.com/zenyxsa"
+          },
+          {
+            tag: "Productivity / Web",
+            title: "Zenify",
+            desc: "Minimalist developer focus workspace blending sleek dark-mode aesthetics with fast keyboard navigation.",
+            tech: ["HTML", "CSS", "JavaScript", "Git"],
+            url: "https://github.com/zenyxsa/Zenify"
+          },
+          {
+            tag: "NLP / Machine Learning",
+            title: "NLP Recommendation Bot",
+            desc: "Team-built natural language recommendation assistant developed under SkillWallet for smart query matching.",
+            tech: ["Python", "NLP", "Chatbot", "Cloud"],
+            url: "https://github.com/zenyxsa"
+          }
+        ];
+
+        const ring = document.getElementById("cylinder-ring");
+        const pillsWrap = document.getElementById("cyl-pills");
+        const runway = document.getElementById("cylinder-runway");
+        const stepDeg = 360 / PROJECTS.length;
+        let manualOffset = 0;
+        let currentIndex = 0;
+
+        function getRadius() {
+          return window.innerWidth < 520 ? 270 : 340;
+        }
+
+        const cards = PROJECTS.map((p, i) => {
+          const card = document.createElement("article");
+          card.className = "cyl-card";
+          card.innerHTML = `
+            <div>
+              <span class="cyl-tag">${p.tag}</span>
+              <h3 class="cyl-title">${p.title}</h3>
+              <p class="cyl-desc">${p.desc}</p>
+            </div>
+            <div>
+              <div class="cyl-tech">${p.tech.map((t) => `<span class="pill">${t}</span>`).join("")}</div>
+              <div class="cyl-actions">
+                <button class="btn btn-ghost detail-btn" type="button">Details</button>
+                <a class="gh-link btn-primary" href="${p.url}" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+              </div>
+            </div>
+          `;
+          const gh = card.querySelector(".gh-link");
+          ["click", "touchend"].forEach((evt) => {
+            gh.addEventListener(evt, (e) => e.stopPropagation(), { passive: true });
+          });
+          card.querySelector(".detail-btn").addEventListener("click", (e) => {
+            e.stopPropagation();
+            openProjectModal(p);
+          });
+          ring.appendChild(card);
+
+          const dot = document.createElement("button");
+          dot.className = "cyl-pill-btn";
+          dot.type = "button";
+          dot.setAttribute("aria-label", `Select ${p.title}`);
+          dot.addEventListener("click", () => {
+            manualOffset = i * stepDeg - getScrollDeg();
+            renderCylinder();
+          });
+          pillsWrap.appendChild(dot);
+          return card;
+        });
+
+        function positionCards() {
+          const r = getRadius();
+          cards.forEach((card, i) => {
+            card.style.transform = `rotateY(${i * stepDeg}deg) translateZ(${r}px)`;
+          });
+        }
+        positionCards();
+        window.addEventListener("resize", positionCards);
+
+        function getScrollDeg() {
+          const rect = runway.getBoundingClientRect();
+          const scrollable = Math.max(1, runway.offsetHeight - window.innerHeight);
+          const progress = Math.min(1, Math.max(0, -rect.top / scrollable));
+          return progress * (360 - stepDeg);
+        }
+
+        function renderCylinder() {
+          const totalDeg = getScrollDeg() + manualOffset;
+          ring.style.transform = `translateZ(-${getRadius()}px) rotateY(${-totalDeg}deg)`;
+          const norm = ((Math.round(totalDeg / stepDeg) % PROJECTS.length) + PROJECTS.length) % PROJECTS.length;
+          currentIndex = norm;
+          cards.forEach((c, idx) => c.classList.toggle("is-active", idx === currentIndex));
+          Array.from(pillsWrap.children).forEach((d, idx) => d.classList.toggle("active", idx === currentIndex));
+        }
+
+        window.addEventListener("scroll", renderCylinder, { passive: true });
+        document.getElementById("cyl-prev").addEventListener("click", () => { manualOffset -= stepDeg; renderCylinder(); });
+        document.getElementById("cyl-next").addEventListener("click", () => { manualOffset += stepDeg; renderCylinder(); });
+        renderCylinder();
+
+        // Modal Logic
+        const modal = document.getElementById("project-modal");
+        function openProjectModal(p) {
+          document.getElementById("modal-tag").textContent = p.tag;
+          document.getElementById("modal-title").textContent = p.title;
+          document.getElementById("modal-desc").textContent = p.desc;
+          document.getElementById("modal-tech").innerHTML = p.tech.map((t) => `<span class="pill">${t}</span>`).join("");
+          document.getElementById("modal-gh").href = p.url;
+          modal.classList.add("open");
+        }
+        function closeModal() { modal.classList.remove("open"); }
+        document.getElementById("modal-close").addEventListener("click", closeModal);
+        document.getElementById("modal-close-2").addEventListener("click", closeModal);
+        modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+      } catch (e) { console.warn("Cylinder error:", e); }
+
+      /* ---------------- Interactive 3D Skill Globe & Matrix ---------------- */
+      try {
+        const SKILLS = [
+          { name: "Python", pct: 88, cat: "languages" },
+          { name: "C / C++", pct: 84, cat: "languages" },
+          { name: "HTML / CSS / JS", pct: 90, cat: "creative" },
+          { name: "Three.js / WebGL", pct: 80, cat: "creative" },
+          { name: "Arch & Hyprland", pct: 92, cat: "systems" },
+          { name: "Niri / Wayland", pct: 88, cat: "systems" },
+          { name: "Kali Linux", pct: 85, cat: "systems" },
+          { name: "Networking", pct: 82, cat: "systems" },
+          { name: "Cloud Computing", pct: 76, cat: "systems" },
+          { name: "Graphic Design", pct: 89, cat: "creative" }
+        ];
+
+        const grid = document.getElementById("skills-grid");
+        function renderSkills(filter) {
+          const list = filter === "all" ? SKILLS : SKILLS.filter((s) => s.cat === filter);
+          grid.innerHTML = list.map((s) => `
+            <div class="skill-card">
+              <div class="skill-top">
+                <span>${s.name}</span>
+                <span class="skill-pct">${s.pct}%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="width:${s.pct}%"></div></div>
+            </div>
+          `).join("");
+        }
+        renderSkills("all");
+
+        document.getElementById("skill-tabs").addEventListener("click", (e) => {
+          const btn = e.target.closest(".tab-btn");
+          if (!btn) return;
+          document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b === btn));
+          renderSkills(btn.getAttribute("data-filter"));
+        });
+
+        // Draggable 3D Tag Sphere
+        const globe = document.getElementById("skill-globe");
+        const tags = SKILLS.map((s, i) => {
+          const el = document.createElement("span");
+          el.className = "globe-tag";
+          el.textContent = s.name;
+          globe.appendChild(el);
+          const phi = Math.acos(-1 + (2 * i + 1) / SKILLS.length);
+          const theta = Math.sqrt(SKILLS.length * Math.PI) * phi;
+          return {
+            el,
+            x: 105 * Math.cos(theta) * Math.sin(phi),
+            y: 105 * Math.sin(theta) * Math.sin(phi),
+            z: 105 * Math.cos(phi)
+          };
+        });
+
+        let rotX = 0.004, rotY = 0.008;
+        let dragging = false, lx = 0, ly = 0;
+
+        globe.addEventListener("pointerdown", (e) => { dragging = true; lx = e.clientX; ly = e.clientY; });
+        window.addEventListener("pointerup", () => { dragging = false; });
+        window.addEventListener("pointermove", (e) => {
+          if (!dragging) return;
+          rotY = (e.clientX - lx) * 0.006;
+          rotX = -(e.clientY - ly) * 0.006;
+          lx = e.clientX; ly = e.clientY;
+        });
+
+        function spinGlobe() {
+          const cosX = Math.cos(rotX), sinX = Math.sin(rotX);
+          const cosY = Math.cos(rotY), sinY = Math.sin(rotY);
+          tags.forEach((p) => {
+            const y1 = p.y * cosX - p.z * sinX;
+            const z1 = p.z * cosX + p.y * sinX;
+            const x2 = p.x * cosY - z1 * sinY;
+            const z2 = z1 * cosY + p.x * sinY;
+            p.x = x2; p.y = y1; p.z = z2;
+            const scale = (z2 + 240) / 345;
+            p.el.style.transform = `translate(-50%, -50%) translate3d(${x2}px, ${y1}px, 0) scale(${scale.toFixed(2)})`;
+            p.el.style.opacity = Math.max(0.28, (z2 + 120) / 230).toFixed(2);
+            p.el.style.zIndex = Math.round(z2 + 120);
+          });
+          if (!dragging) {
+            rotX *= 0.96;
+            rotY = rotY * 0.96 + 0.006 * 0.04;
+          }
+          if (!reducedMotion) requestAnimationFrame(spinGlobe);
+        }
+        spinGlobe();
+      } catch (e) { console.warn("Skills error:", e); }
+
+      /* ---------------- Interactive Arch Terminal + Matrix Rain ---------------- */
+      try {
+        const out = document.getElementById("term-output");
+        const input = document.getElementById("term-input");
+        const mCanvas = document.getElementById("matrix-canvas");
+        const mBtn = document.getElementById("matrix-exit-btn");
+        let matrixRaf = null;
+
+        function startMatrix() {
+          mCanvas.style.display = "block";
+          mBtn.style.display = "block";
+          const ctx = mCanvas.getContext("2d");
+          mCanvas.width = window.innerWidth;
+          mCanvas.height = window.innerHeight;
+          const cols = Math.floor(mCanvas.width / 16);
+          const drops = Array(cols).fill(1);
+          const chars = "01ZENYXSAアイウエオカキクケコ";
+
+          function loop() {
+            ctx.fillStyle = "rgba(4, 10, 8, 0.08)";
+            ctx.fillRect(0, 0, mCanvas.width, mCanvas.height);
+            ctx.fillStyle = "#22c55e";
+            ctx.font = "15px monospace";
+            drops.forEach((y, i) => {
+              const txt = chars[Math.floor(Math.random() * chars.length)];
+              ctx.fillText(txt, i * 16, y * 16);
+              if (y * 16 > mCanvas.height && Math.random() > 0.975) drops[i] = 0;
+              drops[i]++;
+            });
+            matrixRaf = requestAnimationFrame(loop);
+          }
+          cancelAnimationFrame(matrixRaf);
+          loop();
+        }
+
+        function stopMatrix() {
+          cancelAnimationFrame(matrixRaf);
+          mCanvas.style.display = "none";
+          mBtn.style.display = "none";
+        }
+        mBtn.addEventListener("click", stopMatrix);
+        window.addEventListener("keydown", (e) => { if (e.key === "Escape") stopMatrix(); });
+
+        const RESPONSES = {
+          help: "Available commands: neofetch, whoami, projects, skills, matrix, clear",
+          whoami: "Rishabh Kumar (@zenyxsa) — BCA CS Student | Cybersecurity | Arch/Wayland Ricer",
+          projects: "1. EVANGELION SHELL (Niri/Wayland)\n2. Simu-Verse (AI Story Engine)\n3. GhostSec Toolkit\n4. Zenify\n5. 3D Anime Portfolio",
+          skills: "Languages: Python, C, C++, JS/HTML/CSS\nSystems: Arch Linux, Hyprland, Niri, Kali, Networking",
+          neofetch:
+`       /\\         zenyxsa@archlinux
+      /  \\        -----------------
+     /\\   \\       OS: Arch Linux x86_64
+    /      \\      WM: Niri / Hyprland (Wayland)
+   /   ,,   \\     Shell: fish shell
+  /   |  |  -\\    Focus: Cybersecurity & 3D Web
+ /_-''    ''-_\\   GitHub: github.com/zenyxsa`
+        };
+
+        function printLine(txt) {
+          out.textContent += (out.textContent ? "\n" : "") + txt;
+          out.scrollTop = out.scrollHeight;
+        }
+
+        function runCmd(raw) {
+          const cmd = raw.trim().toLowerCase();
+          if (!cmd) return;
+          printLine(`zenyxsa@archlinux:~$ ${cmd}`);
+          if (cmd === "clear") {
+            out.textContent = "";
+            return;
+          }
+          if (cmd === "matrix") {
+            printLine("Launching Matrix rain... Press ESC or click Exit Matrix.");
+            startMatrix();
+            return;
+          }
+          printLine(RESPONSES[cmd] || `fish: command not found: ${cmd}. Try 'help'.`);
+        }
+
+        printLine("Welcome to zenyxsa@archlinux. Type 'help' or tap a quick command below.");
+        document.getElementById("term-form").addEventListener("submit", (e) => {
+          e.preventDefault();
+          runCmd(input.value);
+          input.value = "";
+        });
+        document.querySelectorAll(".chip-btn").forEach((b) => {
+          b.addEventListener("click", () => runCmd(b.getAttribute("data-cmd")));
+        });
+      } catch (e) { console.warn("Terminal error:", e); }
+
+      /* ---------------- Live GitHub Showcase (@zenyxsa) ---------------- */
+      try {
+        const ghGrid = document.getElementById("gh-grid");
+        const FALLBACK_REPOS = [
+          { name: "Zenify", description: "Sleek minimalist developer workspace and web app.", language: "JavaScript", stargazers_count: 1, html_url: "https://github.com/zenyxsa/Zenify" },
+          { name: "EVANGELION-SHELL", description: "Custom Niri/Wayland desktop shell setup for Arch Linux.", language: "Shell", stargazers_count: 2, html_url: "https://github.com/zenyxsa" },
+          { name: "Simu-Verse", description: "AI-based interactive branching story maker.", language: "Python", stargazers_count: 1, html_url: "https://github.com/zenyxsa" }
+        ];
+
+        function renderRepos(repos) {
+          ghGrid.innerHTML = repos.map((r) => `
+            <article class="repo-card">
+              <div>
+                <h4>${r.name}</h4>
+                <p>${r.description || "Repository by @zenyxsa."}</p>
+              </div>
+              <div class="repo-meta">
+                <span>${r.language || "Code"} • ★ ${r.stargazers_count || 0}</span>
+                <a class="gh-link btn-ghost" style="min-height:44px; padding:6px 12px; font-size:0.8rem;" href="${r.html_url}" target="_blank" rel="noopener noreferrer">Open ↗</a>
+              </div>
+            </article>
+          `).join("");
+        }
+
+        renderRepos(FALLBACK_REPOS);
+        fetch("https://api.github.com/users/zenyxsa/repos?sort=updated&per_page=6")
+          .then((res) => (res.ok ? res.json() : Promise.reject()))
+          .then((data) => { if (Array.isArray(data) && data.length) renderRepos(data); })
+          .catch(() => {});
+
+        document.getElementById("copy-gh-btn").addEventListener("click", () => {
+          const url = "https://github.com/zenyxsa";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(() => showToast("Copied https://github.com/zenyxsa"));
+          } else {
+            showToast(url);
+          }
+        });
+      } catch (e) { console.warn("GitHub error:", e); }
+
+      /* ---------------- Contact Form & Active Side Dots ---------------- */
+      try {
+        document.getElementById("contact-form").addEventListener("submit", (e) => {
+          e.preventDefault();
+          showToast("Message queued! Thanks for reaching out.");
+          e.target.reset();
+        });
+
+        const sections = Array.from(document.querySelectorAll("main section[id]"));
+        const dots = Array.from(document.querySelectorAll(".side-dot"));
+        window.addEventListener("scroll", () => {
+          const y = window.scrollY + window.innerHeight * 0.35;
+          let activeId = sections[0]?.id;
+          sections.forEach((s) => { if (s.offsetTop <= y) activeId = s.id; });
+          dots.forEach((d) => d.classList.toggle("active", d.getAttribute("href") === `#${activeId}`));
+        }, { passive: true });
+      } catch (e) { console.warn("Nav/Contact error:", e); }
+    });
+  </script>
+</body>
+</html>
