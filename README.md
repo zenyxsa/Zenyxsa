@@ -10,7 +10,7 @@
 
 I build practical tools, shape Linux desktop experiences, and explore software from the system level up.
 
-[▶ ENTER THE 3D PORTFOLIO](https://zenyxsa.github.io/) · [GitHub](https://github.com/zenyxsa) · [Instagram](https://www.instagram.com/latiosmv/) · [Explore my repositories](https://github.com/zenyxsa?tab=repositories)
+[▶ ENTER THE 3D PORTFOLIO](https://zenyxsa.github.io/Zenyxsa/) · [GitHub](https://github.com/zenyxsa) · [Instagram](https://www.instagram.com/latiosmv/) · [Explore my repositories](https://github.com/zenyxsa?tab=repositories)
 
 </div>
 
