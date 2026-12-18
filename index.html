@@ -1822,48 +1822,69 @@
       try {
         const PROJECTS = [
           {
-            tag: "Wayland / Arch Linux",
-            title: "EVANGELION SHELL",
-            desc: "Custom Niri & Wayland desktop shell built on Arch Linux with animated HUD widgets, dynamic theming, and keyboard-first workflows.",
-            tech: ["Arch Linux", "Niri", "Waybar", "Shell"],
-            url: "https://github.com/zenyxsa"
+            tag: "Cybersecurity / Python",
+            title: "GhostSec",
+            desc: "A Python security toolkit for authorized assessments, OSINT, URL risk analysis, local AI workflows, assessment history, and report export.",
+            tech: ["Python", "OSINT", "Networking", "Ollama"],
+            url: "https://github.com/zenyxsa/ghostsec"
           },
           {
-            tag: "AI / Interactive Story",
-            title: "Simu-Verse",
-            desc: "AI-driven branching story engine where every decision reshapes world state, dialogue trees, and scenario outcomes.",
-            tech: ["Python", "AI", "JavaScript", "HTML/CSS"],
-            url: "https://github.com/zenyxsa"
-          },
-          {
-            tag: "Cybersecurity",
-            title: "GhostSec Toolkit",
-            desc: "Modular network reconnaissance and defensive security learning lab crafted for Kali & Arch Linux environments.",
-            tech: ["Python", "Networking", "Kali Linux", "C++"],
-            url: "https://github.com/zenyxsa"
-          },
-          {
-            tag: "WebGL / 3D",
-            title: "3D Anime Portfolio",
-            desc: "Cinematic Three.js developer portfolio featuring a procedural 3D anime avatar, cylindrical scroll deck, and live Arch shell.",
-            tech: ["Three.js", "WebGL", "Vanilla CSS", "JS"],
-            url: "https://github.com/zenyxsa"
-          },
-          {
-            tag: "Productivity / Web",
+            tag: "Android / Music",
             title: "Zenify",
-            desc: "Minimalist developer focus workspace blending sleek dark-mode aesthetics with fast keyboard navigation.",
-            tech: ["HTML", "CSS", "JavaScript", "Git"],
+            desc: "An extension-based Android music app with support for multiple music sources and a midnight navy, electric blue visual identity.",
+            tech: ["Android", "Kotlin", "Extensions", "Music"],
             url: "https://github.com/zenyxsa/Zenify"
           },
           {
-            tag: "NLP / Machine Learning",
-            title: "NLP Recommendation Bot",
-            desc: "Team-built natural language recommendation assistant developed under SkillWallet for smart query matching.",
-            tech: ["Python", "NLP", "Chatbot", "Cloud"],
-            url: "https://github.com/zenyxsa"
+            tag: "Wayland / Quickshell",
+            title: "zen-niridots",
+            desc: "A customized iNiR desktop shell for Niri, with a focus on a tailored Arch Linux desktop experience.",
+            tech: ["Arch Linux", "Niri", "Quickshell", "QML"],
+            url: "https://github.com/zenyxsa/zen-niridots"
+          },
+          {
+            tag: "Desktop / Qt",
+            title: "ZenWall",
+            desc: "A cross-platform wallpaper switcher built with Qt 6, QML and C++ for Linux/Wayland and Windows.",
+            tech: ["C++17", "Qt 6", "QML", "CMake"],
+            url: "https://github.com/zenyxsa/ZenWall"
+          },
+          {
+            tag: "Desktop / Hyprland",
+            title: "Zenkai Pop",
+            desc: "A customizable Quickshell and Hyprland desktop shell with animated audio widgets, live wallpapers and hardware-aware controls.",
+            tech: ["Hyprland", "Quickshell", "QML", "Linux"],
+            url: "https://github.com/zenyxsa/zenkai-pop"
+          },
+          {
+            tag: "Wallpaper Collection",
+            title: "Zen Wallpaper Collection",
+            desc: "A curated collection of anime, cars, gaming, scenic and aesthetic wallpapers for desktop and mobile devices.",
+            tech: ["Wallpapers", "Curation", "Anime", "Desktop"],
+            url: "https://github.com/zenyxsa/Zen-Wallpaper-Collection"
+          },
+          {
+            tag: "Interactive Web / React",
+            title: "SIMU-VERSE",
+            desc: "A React and Vite web project exploring interactive experiences. Visit the repository for the current implementation.",
+            tech: ["React", "Vite", "JavaScript", "Web"],
+            url: "https://github.com/zenyxsa/SIMU-VERSE"
+          },
+          {
+            tag: "Creative Web",
+            title: "Birthday Card",
+            desc: "A personal creative web project. Open the repository to explore its current files and implementation.",
+            tech: ["Web", "Creative Coding", "HTML"],
+            url: "https://github.com/zenyxsa/Birthday_card"
+          },
+          {
+            tag: "Personal Project",
+            title: "Rose",
+            desc: "A small personal repository and creative experiment.",
+            tech: ["Creative Project", "Web"],
+            url: "https://github.com/zenyxsa/rose"
           }
-        ];
+        ];;
 
         const ring = document.getElementById("cylinder-ring");
         const pillsWrap = document.getElementById("cyl-pills");
@@ -2165,9 +2186,15 @@
         }
 
         renderRepos(FALLBACK_REPOS);
-        fetch("https://api.github.com/users/zenyxsa/repos?sort=updated&per_page=6")
+        fetch("https://api.github.com/users/zenyxsa/repos?type=owner&sort=updated&per_page=100")
           .then((res) => (res.ok ? res.json() : Promise.reject()))
-          .then((data) => { if (Array.isArray(data) && data.length) renderRepos(data); })
+          .then((data) => {
+            if (!Array.isArray(data)) return;
+            const ownedPublicRepos = data
+              .filter((r) => !r.private && !r.fork && !r.archived && r.name.toLowerCase() !== "zenyxsa")
+              .sort((a, b) => new Date(b.pushed_at || b.updated_at) - new Date(a.pushed_at || a.updated_at));
+            if (ownedPublicRepos.length) renderRepos(ownedPublicRepos);
+          })
           .catch(() => {});
 
         document.getElementById("copy-gh-btn").addEventListener("click", () => {
