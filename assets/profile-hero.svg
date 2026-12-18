@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" role="img" aria-labelledby="title desc">
+<title id="title">ZENYXSA — Linux, systems and open source</title>
+<desc id="desc">A futuristic isometric workstation with a floating terminal, layered glass panels, and blue-violet neon geometry.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d1c"/><stop offset=".52" stop-color="#111a39"/><stop offset="1" stop-color="#071d2b"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#24365c" stop-opacity=".96"/><stop offset="1" stop-color="#101a33" stop-opacity=".98"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#8ba8ff" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1600" height="620" rx="30" fill="url(#bg)"/>
+<rect width="1600" height="620" rx="30" fill="url(#grid)"/>
+<ellipse cx="1160" cy="330" rx="300" ry="190" fill="#2563eb" opacity=".18" filter="url(#glow)"/>
+<ellipse cx="1310" cy="160" rx="170" ry="120" fill="#8b5cf6" opacity=".18" filter="url(#glow)"/>
+<g opacity=".35" stroke="#67e8f9" fill="none"><path d="M930 70l300-42 250 145-300 42z"/><path d="M930 70v270l250 145V215"/><path d="M1180 215l300-42v270l-300 42"/></g>
+<g filter="url(#shadow)">
+  <path d="M1010 350l260-150 250 145-260 154z" fill="#0b142b" stroke="#5474c8" stroke-width="2"/>
+  <path d="M1010 350v28l250 148v-27z" fill="#17264b" stroke="#5474c8" stroke-width="1.5"/>
+  <path d="M1260 499l260-154v28l-260 153z" fill="#101c3a" stroke="#5474c8" stroke-width="1.5"/>
+  <path d="M1050 344l220-127 210 121-220 128z" fill="url(#panel)" stroke="#7dd3fc" stroke-opacity=".75" stroke-width="2"/>
+  <path d="M1080 337l190-110 180 104-190 110z" fill="#091426" stroke="#35568f" stroke-width="1.5"/>
+  <path d="M1095 327l175-101 160 92-175 101z" fill="#0c1830"/>
+  <g transform="translate(1130 257) skewY(-30)">
+    <rect width="235" height="112" rx="8" fill="#101d39" stroke="#4f83d9"/>
+    <rect x="0" y="0" width="235" height="19" rx="8" fill="#1d3157"/>
+    <circle cx="13" cy="10" r="3" fill="#fb7185"/><circle cx="25" cy="10" r="3" fill="#fbbf24"/><circle cx="37" cy="10" r="3" fill="#34d399"/>
+    <text x="14" y="43" fill="#67e8f9" font-family="monospace" font-size="12">$</text>
+    <text x="29" y="43" fill="#dbeafe" font-family="monospace" font-size="12"> neofetch</text>
+    <text x="14" y="63" fill="#a5b4fc" font-family="monospace" font-size="10">OS       Arch Linux</text>
+    <text x="14" y="79" fill="#a5b4fc" font-family="monospace" font-size="10">SHELL    fish</text>
+    <text x="14" y="95" fill="#a5b4fc" font-family="monospace" font-size="10">FOCUS    build / explore</text>
+  </g>
+</g>
+<g filter="url(#shadow)">
+  <path d="M1330 90l105-60 105 60-105 61z" fill="#1b2a52" stroke="#8b9cfb" stroke-width="2"/>
+  <path d="M1330 90v116l105 62V151z" fill="#111d3b" stroke="#657be0" stroke-width="2"/>
+  <path d="M1435 151l105-61v116l-105 62z" fill="#26366b" stroke="#8b9cfb" stroke-width="2"/>
+  <path d="M1352 96l83-48 83 48-83 48z" fill="url(#violet)" opacity=".9"/>
+  <path d="M1352 96v92l83 49v-89z" fill="#3730a3"/>
+  <path d="M1435 148l83-52v92l-83 49z" fill="#4f46e5"/>
+  <path d="M1380 98l55-32 55 32-55 32z" fill="#c4b5fd" opacity=".8"/>
+</g>
+<g fill="none" stroke="url(#cyan)" stroke-width="2" opacity=".85"><path d="M910 430l-80 46 80 46"/><path d="M925 500l45-75"/><path d="M1510 300l45 26-45 26"/></g>
+<g fill="#93c5fd" opacity=".85"><circle cx="990" cy="130" r="3"/><circle cx="890" cy="260" r="2"/><circle cx="1480" cy="420" r="3"/><circle cx="820" cy="360" r="2"/><circle cx="1260" cy="40" r="2"/></g>
+<g transform="translate(95 150)">
+  <text x="0" y="0" fill="#67e8f9" font-family="monospace" font-size="18" letter-spacing="7">LINUX  /  OPEN SOURCE  /  SYSTEMS</text>
+  <text x="0" y="105" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="88" font-weight="800" letter-spacing="-3">ZENYXSA</text>
+  <rect x="2" y="132" width="120" height="5" rx="2.5" fill="url(#cyan)"/>
+  <text x="0" y="190" fill="#dbeafe" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="600">Build. Break. Understand. Improve.</text>
+  <text x="0" y="244" fill="#a5b4fc" font-family="Arial,Helvetica,sans-serif" font-size="21">Developer · Linux enthusiast · Cybersecurity learner</text>
+  <text x="0" y="315" fill="#94a3b8" font-family="monospace" font-size="16">[ PYTHON ]  [ RUST ]  [ C / C++ ]  [ WAYLAND ]</text>
+</g>
+<path d="M60 560H1540" stroke="#64748b" stroke-opacity=".25"/>
+<text x="95" y="590" fill="#64748b" font-family="monospace" font-size="13" letter-spacing="3">PERSONAL PROFILE / 2026</text>
+<text x="1505" y="590" text-anchor="end" fill="#64748b" font-family="monospace" font-size="13">EST. CURIOSITY</text>
+</svg>
