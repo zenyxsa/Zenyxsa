@@ -996,14 +996,54 @@
       }
     }
 
+    /* Compact mobile layout: keep the 3D features without oversized gaps */
+    @media (max-width: 600px) {
+      section { padding: 38px 0; }
+      .hero {
+        min-height: 0;
+        padding: 44px 0 30px;
+      }
+      .hero-content { max-width: 100%; }
+      .hero-title { font-size: clamp(2.15rem, 10vw, 3rem); }
+      .hero-desc { font-size: .94rem; margin-bottom: 16px; }
+      .hero-actions { gap: 8px; margin-bottom: 18px; }
+      .hero-stats { gap: 8px; }
+      .stat-card { padding: 12px; }
+      .section-header { margin-bottom: 18px; }
+      .section-sub { font-size: .9rem; }
+      #projects { padding: 28px 0 10px; }
+      .cylinder-runway { height: 118vh; }
+      .cylinder-sticky {
+        top: 62px;
+        height: calc(100svh - 72px);
+        min-height: 0;
+        justify-content: center;
+      }
+      .cylinder-stage {
+        height: min(48svh, 330px);
+        margin: 0 0 8px;
+      }
+      .cylinder-ring { width: 270px; height: 300px; }
+      .cyl-controls { gap: 8px; }
+      .cyl-card { padding: 16px; }
+      .skills-layout { gap: 14px; }
+      .globe-box { padding: 10px; }
+      #skill-globe { width: min(240px, 72vw); height: min(240px, 72vw); }
+      .filter-tabs { gap: 6px; margin-bottom: 10px; }
+      .tab-btn { padding: 7px 10px; font-size: .78rem; }
+      .skills-grid { gap: 8px; }
+      .skill-card { padding: 11px 12px; }
+      .terminal-window { margin-top: 14px; }
+      .container { padding-left: 16px; padding-right: 16px; }
+      .bg-vignette {
+        background: linear-gradient(90deg, rgba(5,8,20,.82), rgba(5,8,20,.58));
+      }
+      #bg-3d { opacity: .48; }
+    }
+
     @media (max-width: 520px) {
-      .cylinder-ring {
-        width: 286px;
-        height: 326px;
-      }
-      .hero-stats {
-        grid-template-columns: 1fr 1fr;
-      }
+      .cylinder-ring { width: 270px; height: 300px; }
+      .hero-stats { grid-template-columns: 1fr 1fr; }
     }
   </style>
 </head>
@@ -1506,7 +1546,8 @@
 
           // Character Root
           const heroGroup = new THREE.Group();
-          heroGroup.position.set(isMobile ? 0.15 : 1.45, -0.35, 0);
+          heroGroup.position.set(isMobile ? 1.25 : 1.45, -0.35, 0);
+          heroGroup.scale.setScalar(isMobile ? 0.78 : 1);
           scene.add(heroGroup);
 
           const skinMat = new THREE.MeshStandardMaterial({ color: 0xf7dcc9, roughness: 0.52, metalness: 0.04 });
