@@ -998,7 +998,7 @@
 
     /* Compact mobile layout: keep the 3D features without oversized gaps */
     @media (max-width: 600px) {
-      section { padding: 38px 0; }
+      section { padding: 30px 0; }
       .hero {
         min-height: 0;
         padding: 44px 0 30px;
@@ -1011,16 +1011,24 @@
       .stat-card { padding: 12px; }
       .section-header { margin-bottom: 18px; }
       .section-sub { font-size: .9rem; }
-      #projects { padding: 28px 0 10px; }
-      .cylinder-runway { height: 118vh; }
-      .cylinder-sticky {
-        top: 62px;
-        height: calc(100svh - 72px);
+      #projects { padding: 24px 0 4px; }
+      /* Mobile: don't keep a tall sticky runway after the carousel controls.
+         Manual Prev/Next remains available; this removes the empty scroll tail. */
+      .cylinder-runway {
+        height: auto;
         min-height: 0;
-        justify-content: center;
+      }
+      .cylinder-sticky {
+        position: relative;
+        top: auto;
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+        justify-content: flex-start;
       }
       .cylinder-stage {
-        height: min(48svh, 330px);
+        height: min(42svh, 300px);
+        min-height: 230px;
         margin: 0 0 8px;
       }
       .cylinder-ring { width: 270px; height: 300px; }
