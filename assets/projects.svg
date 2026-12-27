@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64" role="img" aria-labelledby="title">
+<title id="title">Projects</title>
+<style>
+text {font-family:"JetBrains Mono","DejaVu Sans Mono",Consolas,monospace;stroke-linejoin:round}
+@keyframes pulse {0%,65%,100%{opacity:1}80%{opacity:.38}}
+@keyframes focus {0%,65%,100%{opacity:1}79%{opacity:.52}}
+@keyframes flip {0%,70%,100%{transform:scaleX(1)}77%{transform:scaleX(.03)}}
+@keyframes draw {0%,67%,100%{opacity:1;transform:scaleY(1)}75%{opacity:.18;transform:scaleY(.04)}}
+@keyframes tile {0%,64%,100%{opacity:1;transform:scale(1)}75%{opacity:.15;transform:scale(.52)}}
+@keyframes push {0%,60%,100%{opacity:1}65%,77%{opacity:.14}79%{opacity:1}}
+@keyframes tick {0%,70%,100%{fill:#67020e}80%{fill:#ff5360}90%{fill:#d10617}}
+.beacon{animation:pulse 3s ease-in-out infinite}
+.focus{animation:focus 7s ease-in-out infinite}
+.flip,.draw,.tile{transform-box:fill-box;transform-origin:center}
+.flip{animation:flip 6s ease-in-out infinite}
+.draw{transform-origin:center bottom;animation:draw 7s ease-in-out infinite}
+.tile{animation:tile 7s ease-in-out infinite}
+.push{animation:push 6s linear infinite}
+.tick{animation:tick 2.4s linear infinite}
+
+@media (prefers-reduced-motion:reduce) { * {animation:none!important} }
+</style>
+<rect x="0.5" y="0.5" width="879" height="63" rx="15" fill="#0c0508" stroke="#2b0b12"/>
+<rect x="30" y="26" width="12" height="12" rx="2.4" fill="#f21624" class="beacon"/><text x="52" y="38" font-size="18" fill="#f7edef" text-anchor="start" font-weight="bold" stroke="#f7edef" stroke-width=".55" >projects</text><text x="151.4" y="38" font-size="14" fill="#ccb9b9" text-anchor="start" >gh repo list</text>
+</svg>

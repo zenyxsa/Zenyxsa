@@ -1,0 +1,41 @@
+{
+  "username": "zenyxsa",
+  "name": "RISHABH",
+  "role": "Linux desktop & QML developer",
+  "stack": [
+    "QML",
+    "Shell",
+    "JavaScript",
+    "Python",
+    "CSS",
+    "HTML",
+    "Rust",
+    "Go"
+  ],
+  "projects": [
+    {
+      "name": "Zenify",
+      "description": "Zenify — Modern Android music player by ZenyxSA.",
+      "language": "Android",
+      "stars": 9
+    },
+    {
+      "name": "zenkai-pop",
+      "description": "Zenkai Pop — Custom Quickshell & Hyprland desktop shell.",
+      "language": "QML",
+      "stars": 6
+    },
+    {
+      "name": "zen-niridots",
+      "description": "Minimal & aesthetic Niri dotfiles for a clean, fast Linux desktop.",
+      "language": "QML",
+      "stars": 5
+    },
+    {
+      "name": "ghostsec",
+      "description": "OSINT & cybersecurity reconnaissance toolkit for security research.",
+      "language": "Python",
+      "stars": 4
+    }
+  ]
+}
