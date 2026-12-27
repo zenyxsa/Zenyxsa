@@ -23,13 +23,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zenyxsa/Zenify"><picture><source media="(max-width: 600px)" srcset="./assets/repo-1-sm.svg"><img src="./assets/repo-1.svg" width="49%" alt="Zenify — Zenify — Modern Android music player by ZenyxSA."></picture></a>
-  <a href="https://github.com/zenyxsa/zenkai-pop"><picture><source media="(max-width: 600px)" srcset="./assets/repo-2-sm.svg"><img src="./assets/repo-2.svg" width="49%" alt="zenkai-pop — Zenkai Pop — Custom Quickshell &amp; Hyprland desktop shell."></picture></a>
+  <a href="https://github.com/zenyxsa/Rio-shell"><picture><source media="(max-width: 600px)" srcset="./assets/repo-1-sm.svg"><img src="./assets/repo-1.svg" width="49%" alt="Rio-shell — Streamlined Linux desktop shell for Niri &amp; Umbriel."></picture></a>
+  <a href="https://github.com/zenyxsa/ghostsec"><picture><source media="(max-width: 600px)" srcset="./assets/repo-2-sm.svg"><img src="./assets/repo-2.svg" width="49%" alt="ghostsec — OSINT &amp; cybersecurity reconnaissance toolkit for security research."></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/zenyxsa/zen-niridots"><picture><source media="(max-width: 600px)" srcset="./assets/repo-3-sm.svg"><img src="./assets/repo-3.svg" width="49%" alt="zen-niridots — Minimal &amp; aesthetic Niri dotfiles for a clean, fast Linux desktop."></picture></a>
-  <a href="https://github.com/zenyxsa/ghostsec"><picture><source media="(max-width: 600px)" srcset="./assets/repo-4-sm.svg"><img src="./assets/repo-4.svg" width="49%" alt="ghostsec — OSINT &amp; cybersecurity reconnaissance toolkit for security research."></picture></a>
+  <a href="https://github.com/zenyxsa/zenkai-pop"><picture><source media="(max-width: 600px)" srcset="./assets/repo-3-sm.svg"><img src="./assets/repo-3.svg" width="49%" alt="zenkai-pop — Zenkai Pop — Custom Quickshell &amp; Hyprland desktop shell."></picture></a>
+  <a href="https://github.com/zenyxsa/Zenify"><picture><source media="(max-width: 600px)" srcset="./assets/repo-4-sm.svg"><img src="./assets/repo-4.svg" width="49%" alt="Zenify — Zenify — Modern Android music player by ZenyxSA."></picture></a>
 </p>
 
 <p align="center">

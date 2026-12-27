@@ -14,10 +14,16 @@
   ],
   "projects": [
     {
-      "name": "Zenify",
-      "description": "Zenify — Modern Android music player by ZenyxSA.",
-      "language": "Android",
-      "stars": 9
+      "name": "Rio-shell",
+      "description": "Streamlined Linux desktop shell for Niri & Umbriel.",
+      "language": "QML",
+      "stars": 3
+    },
+    {
+      "name": "ghostsec",
+      "description": "OSINT & cybersecurity reconnaissance toolkit for security research.",
+      "language": "Python",
+      "stars": 4
     },
     {
       "name": "zenkai-pop",
@@ -26,16 +32,10 @@
       "stars": 6
     },
     {
-      "name": "zen-niridots",
-      "description": "Minimal & aesthetic Niri dotfiles for a clean, fast Linux desktop.",
-      "language": "QML",
-      "stars": 5
-    },
-    {
-      "name": "ghostsec",
-      "description": "OSINT & cybersecurity reconnaissance toolkit for security research.",
-      "language": "Python",
-      "stars": 4
+      "name": "Zenify",
+      "description": "Zenify — Modern Android music player by ZenyxSA.",
+      "language": "Android",
+      "stars": 9
     }
   ]
 }
