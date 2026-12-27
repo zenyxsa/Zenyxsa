@@ -20,6 +20,7 @@ const compact = n=>new Intl.NumberFormat('en-US',{notation:'compact',maximumFrac
 const round = n=>+n.toFixed(2);
 const dayCount = n=>num(n)+(n===1?' day':' days');
 const dayMonth = iso=>new Date(iso).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+const slug = name => String(name).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const label = (x,y,val,size=14,color=light,bold=false,anchor='start',extra='')=>
   `<text x="${round(x)}" y="${round(y)}" font-size="${size}" fill="${color}" text-anchor="${anchor}"${bold?` font-weight="bold" stroke="${color}" stroke-width=".55"`:''} ${extra}>${esc(val)}</text>`;
 const box = (x,y,w,h,c,r=2,extra='') =>
@@ -203,7 +204,7 @@ function project(p,i,small) {
   body+=`<circle cx="${x+5.5}" cy="${bottom-5}" r="5.6" fill="${red}"/>`
     +label(x+18,bottom,lang,small?17:13.5,white,true)
     +move(sx,bottom-10,star)+label(sx+18,bottom,compact(p.stars),small?17:13.5,white,true);
-  panel('repo-'+(i+1)+(small?'-sm':''),p.name+' • '+p.description+' • '+p.language+' ★ '+p.stars,w,h,body);
+  panel('repo-'+slug(p.name)+(small?'-sm':''),p.name+' • '+p.description+' • '+p.language+' ★ '+p.stars,w,h,body);
 }
 
 function footer(small) {
@@ -244,8 +245,8 @@ const sections=[
   link(url+'?tab=repositories',picture('projects','Browse projects'))
 ];
 for(let i=0;i<projects.length;i+=2) {
-  const row = projects.slice(i,i+2).map((p,j)=>
-    link(url+'/'+encodeURIComponent(p.name),picture('repo-'+(i+j+1),p.name+' — '+p.description,'49%')));
+  const row = projects.slice(i,i+2).map(p=>
+    link(url+'/'+encodeURIComponent(p.name),picture('repo-'+slug(p.name),p.name+' — '+p.description,'49%')));
   sections.push(row.join('\n  '));
 }
 sections.push(link(url,`<img src="./assets/github.svg" width="24%" alt="Visit ${esc(cfg.username)} on GitHub">`));
